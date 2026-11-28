@@ -10,6 +10,11 @@ permalink: /sitemap.xml
     <loc>{{ p | prepend: site.url }}</loc>
   </url>
   {%- endfor %}
+  {%- for cat in site.data.products %}{% for it in cat.items %}
+  <url>
+    <loc>{{ '/tuotteet/' | append: it.slug | append: '/' | prepend: site.url }}</loc>
+  </url>
+  {%- endfor %}{% endfor %}
   {%- for post in site.posts %}
   <url>
     <loc>{{ post.url | prepend: site.url }}</loc>

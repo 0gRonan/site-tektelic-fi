@@ -16,10 +16,10 @@ description: TEKTELIC KONA LoRaWAN -yhdyskäytävät, CO₂- ja ympäristöantur
   <div class="grid grid-3">
   {%- for it in cat.items %}
     <div class="card product" id="{{ it.slug }}">
-      <img src="{{ '/assets/img/products/' | append: it.slug | append: '.webp' | relative_url }}" alt="{{ it.name }}" loading="lazy" width="300" height="300">
-      <h3>{{ it.name }}</h3>
+      <a class="card-img" href="{{ '/tuotteet/' | append: it.slug | append: '/' | relative_url }}" aria-label="{{ it.name }}"><img src="{{ '/assets/img/products/' | append: it.slug | append: '.webp' | relative_url }}" alt="{{ it.name }}" loading="lazy" width="300" height="300"></a>
+      <h3><a href="{{ '/tuotteet/' | append: it.slug | append: '/' | relative_url }}">{{ it.name }}</a></h3>
       <p>{{ it.desc }}</p>
-      <a class="more" href="{{ site.contact_url | relative_url }}#contact-form">Pyydä tarjous →</a>
+      <a class="more" href="{{ '/tuotteet/' | append: it.slug | append: '/' | relative_url }}">Katso tuote →</a>
     </div>
   {%- endfor %}
   </div>

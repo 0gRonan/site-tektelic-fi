@@ -35,5 +35,5 @@ Vuotoanturi tai vuotojohto ei sellaisenaan ole kokonaisratkaisu – tarvitaan Lo
 
 ## Aiheeseen liittyvää
 
-- Tuote: [COMFORT v2](/tuotteet/#comfort) – ympäristöanturi lämpötilan, kosteuden, valaistuksen ja vuotojen seurantaan.
+- Tuote: [COMFORT v2](/tuotteet/comfort/) – ympäristöanturi lämpötilan, kosteuden, valaistuksen ja vuotojen seurantaan.
 - Ratkaisu: [Vesivuotojen havaitseminen](/ratkaisut/#vuotojen-havaitseminen) – vesivuotojen varhainen havaitseminen palvelinhuoneissa, kellareissa ja tekniikkatiloissa.

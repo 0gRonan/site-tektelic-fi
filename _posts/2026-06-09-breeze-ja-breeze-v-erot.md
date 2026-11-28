@@ -35,7 +35,7 @@ BREEZE sopii hyvin luokkahuoneisiin ja toimistoihin, joissa ilmanlaatu on tärke
 
 ## Aiheeseen liittyvää
 
-- Tuote: [BREEZE-V](/tuotteet/#breeze-v) – sisätilojen CO₂- ja ympäristöanturi, jossa on PIR-läsnäolon tunnistus.
-- Tuote: [BREEZE](/tuotteet/#breeze) – sisätilojen CO₂-anturi lämpötilan, kosteuden, valaistuksen ja ilmanpaineen seurantaan.
+- Tuote: [BREEZE-V](/tuotteet/breeze-v/) – sisätilojen CO₂- ja ympäristöanturi, jossa on PIR-läsnäolon tunnistus.
+- Tuote: [BREEZE](/tuotteet/breeze/) – sisätilojen CO₂-anturi lämpötilan, kosteuden, valaistuksen ja ilmanpaineen seurantaan.
 - Ratkaisu: [Tilojen käyttöasteen seuranta](/ratkaisut/#tilojen-kayttoaste) – reaaliaikaista tietoa tilojen ja työpisteiden käytöstä.
 - Ratkaisu: [CO₂- ja sisäilman laadun seuranta](/ratkaisut/#co2-seuranta) – seuraa hiilidioksidipitoisuutta, lämpötilaa ja ilmankosteutta toimistoissa ja opetustiloissa.

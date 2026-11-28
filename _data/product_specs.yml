@@ -1,0 +1,1298 @@
+# Tuotetiedot: vain TEKTELICin viralliset tietolehdet / tuotesivut (tektelic.com).
+# GENEROITU: product_pages_src/gen_product_pages.py - älä muokkaa käsin.
+kona-micro:
+  official: https://tektelic.com/products/gateways/kona-micro-iot-gateway/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-KONA-Micro-Spec-Sheet_Jun-26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP30
+    - k: Käyttölämpötila
+      v: 0 °C … +40 °C
+    - k: Käyttökosteus
+      v: 5–95 % (tiivistyvä)
+    - k: Mitat
+      v: 120 x 118 x 41,5 mm
+    - k: Paino
+      v: 336 g (245 g ilman akkua)
+    - k: Virransyöttö
+      v: 12 V / 1 A -verkkolaite tai PoE
+    - k: Tehonkulutus
+      v: 2,3 W (Ethernet), 2,6 W (matkaviestinyhteys)
+    - k: Lisäominaisuudet
+      v: 'Varavirta-akku: neljä tuntia'
+    - k: MTBF
+      v: 830 000 h
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: US915, EU868, AU915, AS923
+    - k: Vastaanotto / lähetys
+      v: 8 Rx / 1 Tx
+    - k: Lähetysteho
+      v: 14–27 dBm
+    - k: Vastaanoton herkkyys
+      v: −141 dBm (SF12)
+    - k: Ethernet
+      v: RJ-45 (10/100BaseT)
+    - k: Matkaviestinyhteys
+      v: Sisäinen modeemi, kaksi SIM-korttia
+    - k: LoRa-antenni
+      v: SMA-RC
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED 2014/53/EU), FCC, ISED
+    - k: Turvallisuus
+      v: UL / CSA / EN / IEC 62368-1
+  related:
+  - kona-enterprise
+  - kona-macro
+  - kona-mega
+  - kona-macro-ex
+kona-enterprise:
+  official: https://tektelic.com/products/gateways/kona-enterprise-gateway/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC_KONA_Enterprise_Spec-Sheet-2.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −40 °C … +60 °C
+    - k: Käyttökosteus
+      v: 10–100 % (tiivistyvä)
+    - k: Mitat
+      v: 145,8 x 178,8 x 79,5 mm
+    - k: Paino
+      v: 1,2 kg
+    - k: Virransyöttö
+      v: IEEE 802.3af PoE tai passiivinen PoE 37–57 V DC
+    - k: Tehonkulutus
+      v: 2,5 W (tyypillinen)
+    - k: Asennus
+      v: Tolppa, seinä, masto, DIN-kisko
+    - k: MTBF
+      v: 900 000 h
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: US915, EU868, AU915, AS923
+    - k: Vastaanotto / lähetys
+      v: 8 Rx / 1 Tx
+    - k: Lähetysteho
+      v: 14–27 dBm
+    - k: Vastaanoton herkkyys
+      v: −141 dBm (SF12)
+    - k: Ethernet
+      v: RJ-45 (10/100BaseT)
+    - k: Matkaviestinyhteys
+      v: Sisäinen modeemi; valinnainen ulkoinen antenni
+    - k: LoRa-antenni
+      v: N-tyyppi; sisäänrakennetut LoRaWAN-, matkaviesti- ja GPS-antennit
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED 2014/53/EU), FCC, ISED
+    - k: Turvallisuus
+      v: EN / IEC 62368-1
+  related:
+  - kona-micro
+  - kona-macro
+  - kona-mega
+  - kona-macro-ex
+kona-macro:
+  official: https://tektelic.com/products/gateways/kona-macro-iot-gateway/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/KONA-Macro-IoT-Gateway_16.11.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −40 °C … +60 °C
+    - k: Käyttökosteus
+      v: 10–100 % (tiivistyvä)
+    - k: Mitat
+      v: 144 x 283 x 92 mm
+    - k: Paino
+      v: 2,6 kg
+    - k: Virransyöttö
+      v: 37–57 V DC tai PoE (802.3at)
+    - k: Tehonkulutus
+      v: 14 W (tyypillinen)
+    - k: MTBF
+      v: 850 000 h
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: 'FDD: US915; TDD: EU868, AU915, AS923'
+    - k: Vastaanotto / lähetys
+      v: 16 Rx / 2 Tx
+    - k: Lähetysteho
+      v: 27 dBm
+    - k: Vastaanoton herkkyys
+      v: −142 dBm (SF12)
+    - k: Ethernet
+      v: RJ-45
+    - k: Matkaviestinyhteys
+      v: Sisäinen antenni
+    - k: GPS-antenni
+      v: Sisäinen antenni
+    - k: LoRa-antenni
+      v: N-tyyppi
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED 2014/53/EU), FCC, ISED
+    - k: Turvallisuus
+      v: UL / CSA / EN / IEC 62368-1
+  related:
+  - kona-micro
+  - kona-enterprise
+  - kona-mega
+  - kona-macro-ex
+kona-macro-ex:
+  official: https://tektelic.com/products/gateways/kona-macro-ex/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC_KONA_MacroEx_Spec-Sheet.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: 4X (IP66)
+    - k: Käyttölämpötila
+      v: −40 °C … +60 °C
+    - k: Käyttökosteus
+      v: 10–100 % (tiivistyvä)
+    - k: Mitat
+      v: 352 x 247 x 158 mm
+    - k: Paino
+      v: 15 kg
+    - k: Virransyöttö
+      v: 48 V DC (liitinlista) tai PoE (802.3at)
+    - k: Tehonkulutus
+      v: 14 W (tyypillinen)
+    - k: MTBF
+      v: 850 000 h
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: 'FDD: US915; TDD: EU868, AU915, AS923'
+    - k: Vastaanotto / lähetys
+      v: 16 Rx / 2 Tx
+    - k: Lähetysteho
+      v: 27 dBm
+    - k: Vastaanoton herkkyys
+      v: −142 dBm (SF12)
+    - k: Ethernet
+      v: M25 x 1,5 (RJ-45, IEEE 802.3at)
+    - k: Matkaviestinyhteys
+      v: N-tyyppi (pää + diversity)
+    - k: GPS-antenni
+      v: N-tyyppi
+    - k: LoRa-antenni
+      v: N-tyyppi
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: ATEX-merkintä
+      v: 'II 2 G Ex db [ia Ga] IIB+H2 T6 Gb
+
+        II 2 D Ex tb [ia Da] IIIC T85°C Db'
+    - k: IECEx-merkintä
+      v: 'Ex db [ia Ga] IIB+H2 T6 Gb
+
+        Ex tb [ia Da] IIIC T85°C Db'
+    - k: Pohjois-Amerikan vaaralliset tilat
+      v: 'Class I Div 1 Group B C D T6; Class II Div 1 Group E F G T85°C
+
+        Zone 1 AEx db [ia Ga] IIB+H2 T6 Gb; Zone 21 AEx tb [ia Da] IIIC T85°C Db'
+  related:
+  - kona-micro
+  - kona-enterprise
+  - kona-macro
+  - kona-mega
+kona-mega:
+  official: https://tektelic.com/products/gateways/kona-mega-iot-gateway/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC_Kona-Mega_32-channel-specs-2_nov26.pdf
+    label: KONA Mega 32-kanavainen (EU868, IN865, AU915, AS923, KR920, JP923, BR915)
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC_Kona-Mega_64-channel-specs-2_Nov26.pdf
+    label: KONA Mega 64-kanavainen (US915)
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −40 °C … +60 °C
+    - k: Käyttökosteus
+      v: 10–100 % (tiivistyvä)
+    - k: Mitat
+      v: 222 x 268 x 101 mm
+    - k: Paino
+      v: 5 kg
+    - k: Virransyöttö
+      v: 37–57 V DC tai PoE++ (802.3bt)
+    - k: Tehonkulutus
+      v: 20 W (tyypillinen)
+    - k: MTBF
+      v: 450 000 h
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, IN865, AU915, AS923-1/-2/-3/-4, KR920, JP923, BR915
+    - k: Vastaanotto / lähetys
+      v: 32 + 4 Rx / 4 Tx
+    - k: Lähetysteho
+      v: 2 x 14 dBm
+    - k: Vastaanoton herkkyys
+      v: −142 dBm (SF12)
+    - k: Ethernet
+      v: RJ-45 & PoE (802.3bt)
+    - k: Matkaviestinyhteys
+      v: N-tyyppi (valinnainen)
+    - k: GPS-antenni
+      v: N-tyyppi
+    - k: LoRa-antenni
+      v: N-tyyppi (toinen portti valinnainen)
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED 2014/53/EU), FCC, ISED
+    - k: Turvallisuus
+      v: UL / CSA / EN / IEC 62368-1
+  related:
+  - kona-micro
+  - kona-enterprise
+  - kona-macro
+  - kona-macro-ex
+  note: Alla merkityt tiedot koskevat 32-kanavaista versiota (EU868 ja muut aluekohtaiset suunnitelmat).
+kona-mega-ex:
+  official: https://tektelic.com/products/gateways/kona-mega-ex-iot-gateway/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKELIC_KONA_Mega_Ex_EU_specs.pdf
+    label: KONA Mega Ex (EU)
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −40 °C … +60 °C
+    - k: Käyttökosteus
+      v: 10–100 % (tiivistyvä)
+    - k: Mitat
+      v: 222,2 x 267,6 x 101 mm
+    - k: Paino
+      v: 5 kg
+    - k: Virransyöttö
+      v: 48 V DC tai PoE++
+    - k: Tehonkulutus
+      v: 20 W (tyypillinen)
+    - k: MTBF
+      v: 450 000 h
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: 863–870 MHz
+    - k: Lähetysteho
+      v: 2 x 14 dBm
+    - k: Vastaanoton herkkyys
+      v: −142 dBm (SF12)
+    - k: Ethernet
+      v: M12
+    - k: Matkaviestinyhteys
+      v: N-tyyppi
+    - k: GPS-antenni
+      v: N-tyyppi
+    - k: LoRa-antenni
+      v: N-tyyppi
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: ATEX-merkintä
+      v: 'II 3 G Ex ec [ic] IIC T5 Gc
+
+        II 3 D Ex tc [ic] IIIC T100°C Dc'
+    - k: IECEx-merkintä
+      v: 'Ex ec [ic] IIC T5 Gc
+
+        Ex tc [ic] IIIC T100°C Dc'
+    - k: Ex-hyväksyntä
+      v: ATEX ja IECEx, vyöhykkeet 2 ja 22 (valmistajan tietolehti)
+  related:
+  - kona-micro
+  - kona-enterprise
+  - kona-macro
+  - kona-macro-ex
+breeze:
+  official: https://tektelic.com/products/sensors/breeze-co2-smart-room-sensor/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC_BREEZE_Specs-Sheet_Apr-26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP30
+    - k: Käyttölämpötila
+      v: 0 °C … 60 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 80 x 80 x 26 mm (ilman kiinnikettä); 80 x 80 x 30 mm (kiinnikkeen kanssa)
+    - k: Paino
+      v: 128 g (paristojen kanssa)
+    - k: Paristo
+      v: 2 x AA LTC
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '11 vuotta (15 min / SF7)
+
+        7 vuotta (15 min / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 15 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+    - k: Bluetooth LE
+      v: BLE 5.2, 0 dBm
+    - k: LoRaWAN-sertifikaatti
+      v: LoRaWAN 1.0.4 (EU868)
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: CO₂
+      v: NDIR; 400–5000 ppm; ±(30 ppm + 3 % lukemasta)
+    - k: Lämpötila
+      v: '0–60 °C; ±0,3 °C (5–60 °C: ±0,2 °C)'
+    - k: Ilmankosteus
+      v: '0–100 %; ±4 % (20–80 %: ±2 %)'
+    - k: Valoisuus
+      v: 5–1000 lux
+    - k: Ilmanpaine
+      v: '300–1200 hPa; ±2 hPa (700–1100 hPa: ±1,5 hPa)'
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - breeze-v
+  - comfort
+  - tundra
+  - vivid-v2
+breeze-v:
+  official: https://tektelic.com/products/sensors/breeze-v-occupancy-sensor/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC_BREEZE-V_Specs-Sheet_Apr-26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP30
+    - k: Käyttölämpötila
+      v: 0 °C … 60 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 80 x 80 x 26 mm (ilman kiinnikettä); 80 x 80 x 30 mm (kiinnikkeen kanssa)
+    - k: Paino
+      v: 128 g (paristojen kanssa)
+    - k: Paristo
+      v: 2 x AA LTC
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '10 vuotta (15 min / SF7)
+
+        6 vuotta (15 min / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 15 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+    - k: Bluetooth LE
+      v: BLE 5.2, 0 dBm
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: CO₂
+      v: NDIR; 400–5000 ppm; ±(30 ppm + 3 % lukemasta)
+    - k: Lämpötila
+      v: '0–60 °C; ±0,3 °C (5–60 °C: ±0,2 °C)'
+    - k: Ilmankosteus
+      v: '0–100 %; ±4 % (20–80 %: ±2 %)'
+    - k: Valoisuus
+      v: 5–1000 lux
+    - k: Ilmanpaine
+      v: '300–1100 hPa; ±2 hPa (700–1100 hPa: ±1,5 hPa)'
+    - k: PIR-tunnistuksen kattavuus
+      v: 'Katto: 104° × 104°, korkeus 3 m
+
+        Seinä: vaakasuunta 104°, enintään 7 m'
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - breeze
+  - vivid-v2
+  - vivid-v3
+  - tempo
+comfort:
+  official: https://tektelic.com/products/sensors/comfort-v2-base-smart-room-sensor/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-COMFORT-v2_Spec-Sheet_Apr-26.pdf
+    label: ''
+  - url: https://tektelic.com/wp-content/uploads/COMFORT-v2-Leak-Detection_specs-2_Mar.26.pdf
+    label: COMFORT v2 -vuodonilmaisinversio (3 m köysi / 1,5 m anturi)
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP65
+    - k: Käyttölämpötila
+      v: 0 °C … 60 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 43 x 43 x 22 mm
+    - k: Paino
+      v: 38,6 g (pariston kanssa)
+    - k: Paristo
+      v: 1 x CR2477
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '11 vuotta (60 min / SF7)
+
+        8 vuotta (60 min / SF10)'
+    - k: Lisäominaisuudet
+      v: 2 USB-C-liitintä
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 13 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A ja Class C (Class C lyhentää pariston kestoa merkittävästi)
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: Lämpötila
+      v: '0–5 °C: ±0,3 °C; 5–60 °C: ±0,2 °C'
+    - k: Ilmankosteus
+      v: '0–100 %; ±4 % (20–80 %: ±2 %)'
+    - k: Valoisuus
+      v: 5–1000 lux
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g (säädettävä)
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - breeze
+  - breeze-v
+  - tundra
+  - vivid-v2
+tundra:
+  official: https://tektelic.com/products/sensors/tundra-iot-cold-chain-monitoring-sensor/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-TUNDRA-Spec-Sheet_Sep-26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −40 °C … 70 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 78 x 43 x 41 mm (anturin kanssa)
+    - k: Anturin johdon pituus
+      v: 1,5 m
+    - k: Paino
+      v: 120 g (ilman kiinnikettä ja anturia)
+    - k: Paristo
+      v: 1 x C-Cell LTC (8500 mAh)
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '15 vuotta (10 min / SF7)
+
+        7 vuotta (10 min / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 20 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.2
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: Lämpötila
+      v: '−40 °C … 70 °C; tarkkuus riippuu alueesta: ±0,3 … ±1,2 °C'
+    - k: Ulkoisen anturin lämpötila
+      v: −40 °C … 105 °C; ±2 °C
+    - k: Ilmankosteus
+      v: '0–100 %; ±4 % (20–80 %: ±2 %)'
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g; näytteenottotaajuus 1–400 Hz
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - breeze
+  - breeze-v
+  - comfort
+  - vivid-v2
+vivid-v2:
+  official: https://tektelic.com/products/sensors/vivid-v2-pir-smart-room-sensor/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-VIVID-v2-Spec-Sheet_Apr-26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP65
+    - k: Käyttölämpötila
+      v: 0 °C … 60 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 43 x 43 x 22 mm
+    - k: Paino
+      v: 37,7 g (pariston kanssa)
+    - k: Paristo
+      v: CR2477
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '4 vuotta (60 min / SF7)
+
+        3,5 vuotta (60 min / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 13 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A ja Class C (Class C lyhentää pariston kestoa merkittävästi)
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: Läsnäolon tunnistus
+      v: 'Pöytäasennus: 60° × 60°, korkeus 0,75 m'
+    - k: Lämpötila
+      v: '0–5 °C: ±0,3 °C; 5–60 °C: ±0,2 °C'
+    - k: Ilmankosteus
+      v: '0–100 %; ±4 % (20–80 %: ±2 %)'
+    - k: Valoisuus
+      v: 5–1000 lux
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g (säädettävä)
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - breeze-v
+  - vivid-v3
+  - breeze
+  - comfort
+vivid-v3:
+  official: https://tektelic.com/products/sensors/vivid-v3-pir-smart-room-sensor/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-VIVID-v3-Spec-Sheet_04.26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP65
+    - k: Käyttölämpötila
+      v: 0 °C … 60 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 43 x 43 x 33 mm
+    - k: Paino
+      v: 37,7 g (pariston kanssa)
+    - k: Paristo
+      v: 1 x CR2477
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '4 vuotta (60 min / SF7)
+
+        3,5 vuotta (60 min / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 13 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: PIR-tunnistuksen kattavuus
+      v: 'Seinä: 94° × 20°, korkeus 4 m
+
+        Katto: 86° × 74°, korkeus 2,67 m
+
+        Pöytä: 86° × 74°, korkeus 0,75 m'
+    - k: Lämpötila
+      v: '0–5 °C: ±0,3 °C; 5–60 °C: ±0,2 °C'
+    - k: Ilmankosteus
+      v: '0–100 %; ±4 % (20–80 %: ±2 %)'
+    - k: Valoisuus
+      v: 5–1000 lux
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g (säädettävä)
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - breeze-v
+  - vivid-v2
+  - breeze
+  - comfort
+kiwi:
+  official: https://tektelic.com/products/sensors/kiwi-iot-agriculture-sensor/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-KIWI-Spec-Sheet-Apr-26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −20 °C … +60 °C
+    - k: Käyttökosteus
+      v: 0–100 % (tiivistyvä)
+    - k: Mitat
+      v: 120 x 90 x 58 mm (anturi)
+    - k: Anturin johdon pituus
+      v: 1,5 m
+    - k: Paino
+      v: 224 g (paristojen kanssa)
+    - k: Paristo
+      v: 1 x C-Cell LTC (8500 mAh)
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '11 vuotta (15 min / SF7)
+
+        7 vuotta (15 min / SF10, EU868)
+
+        5 vuotta (15 min / SF10, US915)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 22 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.2
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: Maaperän vesijännite
+      v: Irrometer Watermark -anturi; 0–239 kPa; ±1 kPa
+    - k: Maaperän lämpötila
+      v: −15 °C … +60 °C (termistor); ±2 °C
+    - k: Lämpötila
+      v: '−20…0 °C: ±0,5 °C; 0…60 °C: ±0,3 °C'
+    - k: Ilmankosteus
+      v: '0–100 %; ±4 % (20–80 %: ±2 %)'
+    - k: Valoisuus
+      v: 0–65 535 lux
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - breeze
+  - breeze-v
+  - comfort
+  - tundra
+sparrow:
+  official: https://tektelic.com/products/sensors/sparrow-enterprise-asset-tracker/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTLIC-SPARROW-Spec-Sheet-_Apr-26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP30
+    - k: Käyttölämpötila
+      v: −40 °C … 70 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 65 x 24,5 x 26 mm
+    - k: Paino
+      v: 45,8 g
+    - k: Paristo
+      v: 1 x AA-Cell LTC
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '5,5 vuotta (seurantalaite, 60 min / SF7)
+
+        3,5 vuotta (seurantalaite, 60 min / SF10)
+
+        16 kuukautta (majakka, 24 h / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 15 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+    - k: Bluetooth LE
+      v: BLE 5.2, 0 dBm
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: BLE-protokollat
+      v: iBeacon, Eddystone UID, Eddystone TLM
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g; näytteenottotaajuus 1–400 Hz
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - stork
+  - orca
+  - chickadee
+  - robin
+stork:
+  official: https://tektelic.com/products/sensors/stork-asset-tracker/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-STORK-Spec-Sheet_27_Oct_26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −40 °C … 70 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 65 x 43 x 41 mm (ilman kiinnikettä); 65 x 45 x 41 mm (kiinnikkeen kanssa)
+    - k: Paino
+      v: 120 g (ilman kiinnikettä)
+    - k: Paristo
+      v: 1 x C-Cell LTC
+    - k: Ulkoinen virransyöttö
+      v: 9–16 V DC, 100 mA (vain ulkoisella virransyötöllä varustetut mallit)
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '5 vuotta (oletusraportointi / SF7)
+
+        4,5 vuotta (oletusraportointi / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 15 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+    - k: Bluetooth LE
+      v: BLE 5.2, 0 dBm
+    - k: Wi-Fi
+      v: 802.11b/g/n
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g; näytteenottotaajuus 1–400 Hz
+    - k: GNSS
+      v: GPS L1 + SBAS (EGNOS, WAAS); BeiDou B1; 2,5 m (CEP 50, avoimen taivaan alla)
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - sparrow
+  - orca
+  - chickadee
+  - robin
+orca:
+  official: https://tektelic.com/products/sensors/orca-industrial-gps-asset-tracker/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-ORCA-Spec-Sheet_Apr-26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −40 °C … 70 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 195 x 101 x 50 mm
+    - k: Paino
+      v: 300 g (ilman paristoja; +95 g jokaista paristoa kohti)
+    - k: Paristo
+      v: 2 x D-Cell LTC
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '5 vuotta (oletusraportointi / SF7)
+
+        4,5 vuotta (oletusraportointi / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 22 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: GNSS
+      v: 2,5 m (CEP 50, avoimen taivaan alla)
+    - k: GNSS-paikannuksen aloitusaika (TTFF)
+      v: kylmäkäynnistys 26 s, kuumakäynnistys 1 s
+    - k: Oletusraportointi
+      v: 1 sijaintiraportti tunnissa paikallaan; liikkeessä tapahtumapohjainen
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g; näytteenottotaajuus 1–400 Hz
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - sparrow
+  - stork
+  - chickadee
+  - robin
+chickadee:
+  official: https://tektelic.com/products/sensors/chickadee-wearable-badge-tracker/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-CHICKADEE-Spec-Sheet-_Mar26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −10 °C … 55 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 95 x 56 x 11 mm
+    - k: Paino
+      v: 84 g
+    - k: Paristo
+      v: Sisäinen, ei vaihdettava ladattava litiumioniakku (polymeeri)
+    - k: Virransyöttö
+      v: USB-C (5 V, 300 mA) tai latauskoskettimet (6–15 V DC, enintään 0,3 A)
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '6 kuukautta (oletusraportointi / SF7)
+
+        5 kuukautta (oletusraportointi / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 14 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+    - k: Bluetooth LE
+      v: BLE 5.3, 0 dBm
+    - k: Wi-Fi
+      v: 802.11b/g/n
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: GNSS
+      v: GPS L1 + SBAS (EGNOS, WAAS); BeiDou B1; 2,5 m (CEP 50, avoimen taivaan alla)
+    - k: Oletusraportointi
+      v: Paikallaan 60 min, liikkeessä 10 min, hätätilassa 4 min välein
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g; näytteenottotaajuus 1–400 Hz
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - seal
+  - seal-ex
+  - robin
+  - sparrow
+robin:
+  official: https://tektelic.com/products/sensors/robin-outdoor-panic-button/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-ROBIN-Spec-Sheet_Apr-26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −20 °C … 85 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 65 x 43 x 36 mm (ilman kiinnikettä)
+    - k: Paino
+      v: 120 g
+    - k: Paristo
+      v: 1 x C-Cell LTC
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '16 vuotta (seurantalaite, 60 min / SF7)
+
+        11 vuotta (seurantalaite, 60 min / SF10)
+
+        4 vuotta (majakka, 24 h / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 15 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+    - k: Bluetooth LE
+      v: BLE 5.2, 0 dBm
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: BLE-protokollat
+      v: iBeacon, Eddystone UID, Eddystone TLM
+    - k: Oletusraportointi
+      v: Normaalitilassa 60 min, hätätilassa 1 min välein
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g; näytteenottotaajuus 1–400 Hz
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - seal
+  - seal-ex
+  - chickadee
+  - sparrow
+seal:
+  official: https://tektelic.com/products/sensors/seal-wearable-gps-tracker/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-SEAL-Spec-Sheet_Apr-26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −20 °C … 60 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 104 x 70 x 33,8 mm (ilman klipsiä); 104 x 70 x 57,8 mm (klipsin kanssa)
+    - k: Paino
+      v: 100 g (ilman paristoja; +15 g jokaista paristoa kohti)
+    - k: Paristo
+      v: 3 x AA-Cell LID
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '8 kuukautta (oletusraportointi / SF7)
+
+        7 kuukautta (oletusraportointi / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 15 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: GNSS
+      v: GPS/QZSS, GLONASS, Galileo, BeiDou; 2,5 m (CEP 50, avoimen taivaan alla)
+    - k: GNSS-paikannuksen aloitusaika (TTFF)
+      v: kylmäkäynnistys 60 s, kuumakäynnistys 5 s
+    - k: Tietojen tallennus
+      v: enintään 3 000 tallennetta
+    - k: Geoaidat
+      v: enintään 4 ympyränmuotoista geoaitaa
+    - k: Oletusraportointi
+      v: Normaalitilassa 15 min, hätätilassa 1 min välein
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g; näytteenottotaajuus 1–400 Hz
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - seal-ex
+  - robin
+  - chickadee
+  - sparrow
+seal-ex:
+  official: https://tektelic.com/products/sensors/seal-ex-wearable-atex-safety-gps-tracker/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/SEAL-Ex_Werable-GPS-Tracker_Spec-Sheet-Nov-26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −20 °C … 52 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 104 x 70 x 33,8 mm (ilman klipsiä); 104 x 70 x 57,8 mm (klipsin kanssa)
+    - k: Paino
+      v: 100 g (ilman paristoja; +15 g jokaista paristoa kohti)
+    - k: Paristo
+      v: 2 x AA Energizer L91
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '7 kuukautta (oletusraportointi / SF7)
+
+        6 kuukautta (oletusraportointi / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 15 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: GNSS
+      v: GPS/QZSS, GLONASS, Galileo, BeiDou; 2,5 m (avoimen taivaan alla)
+    - k: GNSS-paikannuksen aloitusaika (TTFF)
+      v: kylmäkäynnistys 60 s, kuumakäynnistys 5 s
+    - k: Tietojen tallennus
+      v: enintään 3 000 tallennetta
+    - k: Geoaidat
+      v: enintään 4 ympyränmuotoista geoaitaa
+    - k: Oletusraportointi
+      v: Normaalitilassa 15 min, hätätilassa 1 min välein
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g; näytteenottotaajuus 1–400 Hz
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Ex-hyväksyntä
+      v: IECEx, ATEX Zone 1
+    - k: ATEX-merkintä
+      v: II 2 G Ex ia IIC T4 Gb
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+  related:
+  - seal
+  - robin
+  - chickadee
+  - sparrow
+memo:
+  official: https://tektelic.com/products/sensors/memo-multi-purpose-display-tablet/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-MEMO-Spec-Sheet_May-26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP30
+    - k: Käyttölämpötila
+      v: 5 °C … 40 °C
+    - k: Käyttökosteus
+      v: 5–95 % (tiivistyvä)
+    - k: Mitat
+      v: 155 x 110 x 20 mm
+    - k: Paino
+      v: '340 g (paristojen kanssa)
+
+        280 g (ilman paristoja)'
+    - k: Paristo
+      v: 4 x AA LID (7000 mAh)
+    - k: Ulkoinen virransyöttö
+      v: PoE tai 5 V DC (tynnyriliitin)
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '1 vuosi (2 h, 12 näytön päivitystä päivässä)
+
+        6 kuukautta (10 min, 144 näytön päivitystä päivässä)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 15 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A (paristokäyttö) tai Class C (ulkoinen virta)
+    - k: LoRaWAN-määrittely
+      v: 1.0.2
+  - title: Näyttö
+    rows:
+    - k: Näytön koko
+      v: 122 x 90,5 mm
+    - k: Resoluutio
+      v: 1024 x 758
+    - k: Värit
+      v: 16 harmaasävyä (yksivärinen E-Ink)
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - tempo
+tempo:
+  official: https://tektelic.com/products/sensors/tempo-meeting-room-display-tablet/
+  datasheets:
+  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-TEMPO-Spec-Sheet_May-26.pdf
+    label: ''
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP30
+    - k: Käyttölämpötila
+      v: 5 °C … 40 °C
+    - k: Käyttökosteus
+      v: 5–95 % (tiivistyvä)
+    - k: Mitat
+      v: 155 x 110 x 20 mm
+    - k: Paino
+      v: '340 g (paristojen kanssa)
+
+        280 g (ilman paristoja)'
+    - k: Paristo
+      v: 4 x AA LID (7000 mAh)
+    - k: Ulkoinen virransyöttö
+      v: PoE tai 5 V DC (tynnyriliitin)
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '1 vuosi (2 h, 12 näytön päivitystä päivässä)
+
+        6 kuukautta (10 min, 144 näytön päivitystä päivässä)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 15 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A (paristokäyttö) tai Class C (ulkoinen virta)
+    - k: LoRaWAN-määrittely
+      v: 1.0.2
+  - title: Näyttö
+    rows:
+    - k: Näytön koko
+      v: 122 x 90,5 mm
+    - k: Resoluutio
+      v: 1024 x 758
+    - k: Värit
+      v: 16 harmaasävyä (yksivärinen E-Ink)
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - breeze-v
+  - memo

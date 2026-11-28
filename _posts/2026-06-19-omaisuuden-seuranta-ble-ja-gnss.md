@@ -37,7 +37,7 @@ Seurantalaitteet tuottavat sijaintitietoa, mutta kartan, geoaitojen (vyöhykkeid
 
 ## Aiheeseen liittyvää
 
-- Tuote: [STORK](/tuotteet/#stork) – LoRaWAN-seurantalaite omaisuudelle: GNSS-, BLE- ja Wi-Fi-skannaus sisällä ja ulkona.
-- Tuote: [ORCA](/tuotteet/#orca) – LoRaWAN-GPS-seurantalaite konttien, kuljetusten ja teollisuuslaitteiden sijainnin seurantaan.
-- Tuote: [SPARROW](/tuotteet/#sparrow) – yhdistää LoRaWANin ja BLE:n omaisuuden sijainnin seurantaan sisätiloissa.
+- Tuote: [STORK](/tuotteet/stork/) – LoRaWAN-seurantalaite omaisuudelle: GNSS-, BLE- ja Wi-Fi-skannaus sisällä ja ulkona.
+- Tuote: [ORCA](/tuotteet/orca/) – LoRaWAN-GPS-seurantalaite konttien, kuljetusten ja teollisuuslaitteiden sijainnin seurantaan.
+- Tuote: [SPARROW](/tuotteet/sparrow/) – yhdistää LoRaWANin ja BLE:n omaisuuden sijainnin seurantaan sisätiloissa.
 - Ratkaisu: [Omaisuuden seuranta](/ratkaisut/#omaisuuden-seuranta) – laitteiden, työkalujen ja kaluston sijainnin ja tilan seuranta sisällä ja ulkona.

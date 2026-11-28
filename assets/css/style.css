@@ -142,3 +142,31 @@ body{font-variant-numeric:lining-nums}
 .hp{position:absolute;left:-9999px;top:auto;height:0;width:0;overflow:hidden}
 @media(max-width:760px){.form-row,.choices{grid-template-columns:1fr}}
 .contact-form .btn{width:auto;justify-self:start}
+
+/* ---- Tootelehed / tuotesivut (product pages) ---- */
+.breadcrumb{font-size:14px;margin:0 0 18px}
+.breadcrumb ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;color:var(--muted)}
+.breadcrumb li+li::before{content:"›";margin-right:6px;color:var(--muted)}
+.breadcrumb a{text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb [aria-current]{color:var(--ink);font-weight:600}
+.product-hero{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:40px;align-items:center;padding:8px 0 40px}
+.product-media{background:var(--soft);border:1px solid var(--border);border-radius:14px;padding:24px}
+.product-media img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain}
+.product-summary h1{margin-top:.1em}
+.product-summary .lead{margin-bottom:22px}
+.small{font-size:14px}
+.btn-ds::before{content:"\2193";display:inline-block;margin-right:8px;font-weight:700}
+.spec-table{width:100%;border-collapse:collapse;font-size:16px;margin:8px 0 12px}
+.spec-table th,.spec-table td{border-bottom:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top}
+.spec-table tbody th[scope=row]{width:34%;font-weight:600;color:var(--ink);background:var(--soft)}
+.spec-table .spec-group th{background:var(--accent);color:var(--primary);font-size:14px;text-transform:uppercase;letter-spacing:.06em;border-bottom:none}
+.ds-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ds-list li{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ds-list .btn{white-space:normal}
+.link-list{margin:0;padding-left:1.2em}
+.link-list li{margin:.3em 0}
+.card .card-img{display:block}
+.card.product h3 a{text-decoration:none;color:inherit}
+.card.product h3 a:hover{color:var(--primary)}
+@media(max-width:760px){.product-hero{grid-template-columns:1fr;gap:20px}.spec-table th,.spec-table td{display:block;width:auto!important}.spec-table tbody th[scope=row]{border-bottom:none;padding-bottom:2px;background:none;color:var(--muted);font-size:13px}.spec-table td{padding-top:0}}

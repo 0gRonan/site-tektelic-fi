@@ -45,7 +45,7 @@ description: "TEKTELICin teollisuusluokan LoRaWAN-anturit ja -yhdyskäytävät r
   <div class="grid grid-4">
   {%- assign featured = "breeze,breeze-v,comfort,tundra,kona-micro,kona-macro,stork,tempo" | split: "," %}
   {%- for cat in site.data.products %}{% for it in cat.items %}{% if featured contains it.slug %}
-    <a class="card card-link product" href="{{ '/tuotteet/' | relative_url }}#{{ it.slug }}">
+    <a class="card card-link product" href="{{ '/tuotteet/' | append: it.slug | append: '/' | relative_url }}">
       <img src="{{ '/assets/img/products/' | append: it.slug | append: '.webp' | relative_url }}" alt="{{ it.name }}" loading="lazy" width="300" height="300">
       <h3>{{ it.name }}</h3>
       <p>{{ it.desc }}</p>

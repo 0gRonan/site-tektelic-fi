@@ -41,6 +41,6 @@ Aloita kohteen kartasta ja kattavuusvaatimuksista, ja arvioi sitten laitteiden m
 
 ## Aiheeseen liittyvää
 
-- Tuote: [KONA Micro Gen 2](/tuotteet/#kona-micro) – LoRaWAN-yhdyskäytävä sisätiloihin: Ethernet, kahden SIM-kortin mobiiliyhteys ja varavirta-akku.
-- Tuote: [KONA Macro](/tuotteet/#kona-macro) – IP67-koteloitu LoRaWAN-yhdyskäytävä laajoihin anturiverkkoihin.
+- Tuote: [KONA Micro Gen 2](/tuotteet/kona-micro/) – LoRaWAN-yhdyskäytävä sisätiloihin: Ethernet, kahden SIM-kortin mobiiliyhteys ja varavirta-akku.
+- Tuote: [KONA Macro](/tuotteet/kona-macro/) – IP67-koteloitu LoRaWAN-yhdyskäytävä laajoihin anturiverkkoihin.
 - Ratkaisu: [Yksityinen LoRaWAN-verkko](/ratkaisut/#yksityinen-lorawan) – rakenna oma LoRaWAN-verkko KONA-yhdyskäytävillä.
