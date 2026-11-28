@@ -19,7 +19,7 @@ description: TEKTELIC KONA LoRaWAN -yhdyskäytävät, CO₂- ja ympäristöantur
       <img src="{{ '/assets/img/products/' | append: it.slug | append: '.webp' | relative_url }}" alt="{{ it.name }}" loading="lazy" width="300" height="300">
       <h3>{{ it.name }}</h3>
       <p>{{ it.desc }}</p>
-      <a class="more" href="mailto:{{ site.contact_email }}?subject={{ 'Tarjouspyyntö: ' | append: it.name | uri_escape }}">Pyydä tarjous →</a>
+      <a class="more" href="{{ site.contact_url | relative_url }}#contact-form">Pyydä tarjous →</a>
     </div>
   {%- endfor %}
   </div>
