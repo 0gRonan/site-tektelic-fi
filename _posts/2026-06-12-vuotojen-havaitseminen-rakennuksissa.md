@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Vuotojen havaitseminen rakennuksissa: näin suojaat tilat"
+title: "Vuotojen havaitseminen rakennuksissa"
 description: "Miten LoRaWAN-antureilla ja vuotoantureilla havaitaan vuodot palvelin- ja tekniikkatiloissa ajoissa ennen vakavia vahinkoja."
 date: 2026-06-12 09:00:00 +0000
 slug: vuotojen-havaitseminen-rakennuksissa

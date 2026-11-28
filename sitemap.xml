@@ -8,11 +8,13 @@ permalink: /sitemap.xml
   {%- for p in static_pages %}
   <url>
     <loc>{{ p | prepend: site.url }}</loc>
+    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
   </url>
   {%- endfor %}
   {%- for cat in site.data.products %}{% for it in cat.items %}
   <url>
     <loc>{{ '/tuotteet/' | append: it.slug | append: '/' | prepend: site.url }}</loc>
+    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
   </url>
   {%- endfor %}{% endfor %}
   {%- for post in site.posts %}

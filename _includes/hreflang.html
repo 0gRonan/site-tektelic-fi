@@ -1,0 +1,13 @@
+{%- assign hl = site.data.hreflang -%}
+{%- assign other_path = nil -%}
+{%- if page.layout == 'product' and page.product -%}
+  {%- assign other_path = hl.product_prefix | append: page.product | append: '/' -%}
+{%- elsif page.layout == 'post' and hl.posts[page.slug] -%}
+  {%- assign other_path = hl.posts[page.slug] -%}
+{%- elsif hl.pages[page.url] -%}
+  {%- assign other_path = hl.pages[page.url] -%}
+{%- endif -%}
+{%- if other_path -%}
+<link rel="alternate" hreflang="{{ hl.self_lang }}" href="{{ canonical }}">
+<link rel="alternate" hreflang="{{ hl.other_lang }}" href="{{ hl.counterpart_base | append: other_path }}">
+{%- endif -%}

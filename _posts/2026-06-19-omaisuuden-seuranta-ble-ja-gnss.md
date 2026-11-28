@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Omaisuuden seuranta: BLE ja GNSS käyttötarkoituksen mukaan"
+title: "Omaisuuden seuranta: BLE ja GNSS käytön mukaan"
 description: "Milloin käyttää BLE:tä, milloin GNSS:ää ja milloin Wi-Fiä seurantaan – ja miten valita SPARROW, STORK ja ORCA ympäristön mukaan."
 date: 2026-06-19 09:00:00 +0000
 slug: omaisuuden-seuranta-ble-ja-gnss

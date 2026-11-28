@@ -1,10 +1,10 @@
 ---
 layout: default
 permalink: /blogi/
-title: Blogi – artikkeleita LoRaWANista ja IoT-anturiseurannasta
+title: Blogi – LoRaWAN ja IoT-seuranta Suomessa
 description: Artikkeleita LoRaWANista, IoT-antureista ja langattomasta seurannasta Suomessa – oppaita, vertailuja ja vinkkejä TEKTELIC-laitteiden valintaan.
 ---
-<h1>{{ site.t.blog }}</h1>
+<h1>Artikkelit LoRaWANista ja IoT-seurannasta Suomessa</h1>
 <p class="lead">Artikkeleita LoRaWANista, IoT-antureista ja langattomasta seurannasta Suomessa.</p>
 {% if site.posts.size == 0 %}
 <div class="empty">
@@ -16,7 +16,7 @@ description: Artikkeleita LoRaWANista, IoT-antureista ja langattomasta seurannas
   {%- for post in site.posts %}
   <li class="post-card">
     {%- if post.image %}
-    <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | relative_url }}" alt="" loading="lazy"></a>
+    <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy" width="240" height="150"></a>
     {%- endif %}
     <div>
       <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d.%m.%Y' }}</time>{% if post.category %} · {{ post.category }}{% endif %}</p>

@@ -54,3 +54,5 @@ Operator: **E2Technologies OÜ**. Registry code 17321777, Lõõtsa tn 5, Lasnam�
 - Regenerate with `/workspace/blogs/.venv/bin/python /workspace/blogs/product_pages_src/gen_product_pages.py` (writes the overlays), then `build_site_fi.py`. `check_site.py` validates cards, pages, anchors, links and the absence of `.pdf` hrefs (local build or live).
 - JSON-LD `Product` (no price/rating) + `BreadcrumbList`; product URLs are in `sitemap.xml`; `launched: false` still applies (noindex).
 - Finnish copy for labels/units needs native proofreading before launch.
+
+- On-page SEO (28/11/2026): 404 stays `noindex` even after launch; `hreflang` et↔fi on counterpart pages; titles use a short `| TEKTELIC` suffix; blog listing/home use `image_alt`; blog images are resized to ~1200px / 80–120 KB at build time; sitemap has `lastmod` on every URL. `launched: false` still applies (global noindex + robots Disallow).
