@@ -3,7 +3,7 @@
 # false -> <meta robots noindex,nofollow> everywhere + robots.txt Disallow: /
 # true  -> indexable, robots.txt allows crawling and points to sitemap.xml
 # ---------------------------------------------------------------
-launched: false
+launched: true
 
 title: TEKTELIC Suomi
 site_name: TEKTELIC Suomi
