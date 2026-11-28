@@ -1,0 +1,62 @@
+# ---------------------------------------------------------------
+# LAUNCH SWITCH: keep `false` until Eric approves publication.
+# false -> <meta robots noindex,nofollow> everywhere + robots.txt Disallow: /
+# true  -> indexable, robots.txt allows crawling and points to sitemap.xml
+# ---------------------------------------------------------------
+launched: false
+
+title: TEKTELIC Suomi
+site_name: TEKTELIC Suomi
+description: TEKTELIC LoRaWAN-anturit ja -yhdyskäytävät rakennusten, tilojen ja ympäristön langattomaan seurantaan Suomessa. Konsultointi, integrointi ja tuki.
+lang: fi
+locale: fi_FI
+url: https://tektelic.fi
+baseurl: ''
+main_site: https://tektelic.fi
+contact_url: /yhteystiedot/
+privacy_url: /tietosuoja/
+legal_entity: E2Technologies OÜ
+legal_lines:
+- Rekisterikoodi 17321777
+- Lõõtsa tn 5, Lasnamäe linnaosa, 11415 Tallinn, Viro
+contact_email: info@0gbaltics.com
+contact_form_endpoint: https://bumyucgiitfuuogjvwva.supabase.co/rest/v1/web_form_leads
+supabase_anon_key: sb_publishable_nmesNKs3nSMeNabJIrA42A_Fln8FLsP
+og_image: /assets/img/og-default.png
+nav:
+- label: Tuotteet
+  url: /tuotteet/
+- label: Ratkaisut
+  url: /ratkaisut/
+- label: Blogi
+  url: /blogi/
+- label: Meistä
+  url: /meista/
+- label: Yhteystiedot
+  url: /yhteystiedot/
+t:
+  blog: Blogi
+  skip: Siirry sisältöön
+  back_to_blog: Takaisin blogiin
+  read_more: Lue lisää
+  empty_title: Tulossa pian
+  empty_text: Tänne ilmestyy pian artikkeleita LoRaWANista, esineiden internetistä ja langattomasta seurannasta.
+  cta_title: Suunnitteletko IoT-hanketta?
+  cta_text: Kerro meille hankkeestasi – autamme valitsemaan sopivat LoRaWAN-yhdyskäytävät ja -anturit.
+  cta_button: Pyydä tarjous
+  footer_tagline: TEKTELIC LoRaWAN-yhdyskäytävät ja -anturit esineiden internetin (IoT) hankkeisiisi Suomessa.
+  footer_links: Linkit
+  footer_operator: Operaattori
+  privacy: Tietosuojaseloste
+  copyright: TEKTELIC on valmistajan tavaramerkki. Kaikki oikeudet pidätetään.
+  not_found: Sivua ei löytynyt.
+permalink: /blogi/:title/
+timezone: Europe/Helsinki
+markdown: kramdown
+future: false
+exclude:
+- README.md
+- LICENSE
+- Gemfile
+- Gemfile.lock
+- node_modules

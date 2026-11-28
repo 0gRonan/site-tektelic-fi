@@ -1,0 +1,120 @@
+<div class="contact-form-wrap">
+  <p class="form-status form-status-ok" hidden role="status"></p>
+  <p class="form-status form-status-err" hidden role="alert"></p>
+<form class="contact-form" id="contact-form" novalidate
+      data-endpoint="{{ site.contact_form_endpoint }}"
+      data-anon-key="{{ site.supabase_anon_key }}"
+      data-email="{{ site.contact_email }}"
+      action="mailto:{{ site.contact_email }}"
+      method="post" enctype="text/plain">
+  <input type="hidden" name="lead_type" value="quote">
+  <input type="hidden" name="source" value="tektelic.fi">
+
+  <div class="hp" aria-hidden="true">
+    <label for="website">Website</label>
+    <input id="website" type="text" name="website" tabindex="-1" autocomplete="off">
+  </div>
+
+  <div class="form-row">
+    <div class="field">
+      <label for="full_name">Etu- ja sukunimi <span class="req">*</span></label>
+      <input id="full_name" name="full_name" type="text" autocomplete="name" required placeholder="Etu- ja sukunimesi">
+      <p class="field-error" hidden></p>
+    </div>
+    <div class="field">
+      <label for="company">Yritys / organisaatio <span class="req">*</span></label>
+      <input id="company" name="company" type="text" autocomplete="organization" required placeholder="Yrityksen nimi">
+      <p class="field-error" hidden></p>
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="field">
+      <label for="email">Sähköposti <span class="req">*</span></label>
+      <input id="email" name="email" type="email" autocomplete="email" required placeholder="nimi@yritys.fi">
+      <p class="field-error" hidden></p>
+    </div>
+    <div class="field">
+      <label for="phone">Puhelin <span class="opt">(ei pakollinen)</span></label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+358 …">
+      <p class="field-error" hidden></p>
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="prospect_type">Profiilisi <span class="req">*</span></label>
+    <select id="prospect_type" name="prospect_type" required>
+      <option value="" disabled selected>Valitse…</option>
+      <option value="end_customer">Loppuasiakas</option>
+      <option value="integrator_installer">Integraattori / asentaja</option>
+      <option value="distributor_reseller">Jakelija / jälleenmyyjä</option>
+      <option value="consultant">Suunnittelija / konsultti</option>
+      <option value="public_organisation">Julkisen sektorin organisaatio</option>
+      <option value="other">Muu</option>
+    </select>
+    <p class="field-error" hidden></p>
+  </div>
+
+  <fieldset class="field">
+    <legend>Mikä kiinnostaa sinua? <span class="opt">(voit valita useita)</span> <span class="req">*</span></legend>
+    <div class="choices">
+      <label class="choice"><input type="checkbox" name="interest" value="sensors"> <span>Anturit</span></label>
+      <label class="choice"><input type="checkbox" name="interest" value="lorawan_gateways"> <span>LoRaWAN-yhdyskäytävät</span></label>
+      <label class="choice"><input type="checkbox" name="interest" value="indoor_air_quality"> <span>CO₂- ja ilmanlaadun seuranta</span></label>
+      <label class="choice"><input type="checkbox" name="interest" value="bms_integration"> <span>BMS-integraatio</span></label>
+      <label class="choice"><input type="checkbox" name="interest" value="other_unsure"> <span>Muu / ei vielä tarkennettu</span></label>
+    </div>
+    <p class="field-error" data-for="interest" hidden></p>
+  </fieldset>
+
+  <div class="field">
+    <label for="message">Hankkeen kuvaus <span class="opt">(ei pakollinen)</span></label>
+    <textarea id="message" name="message" rows="5" placeholder="Mitä haluat seurata tai yhdistää? Kuvaile lyhyesti kohdetta ja tarvettasi."></textarea>
+  </div>
+
+  <details class="more-info">
+    <summary>Lisätietoja hankkeesta</summary>
+    <div class="form-row more-info-body">
+      <div class="field">
+        <label for="quantity_range">Laitteiden likimääräinen määrä</label>
+        <select id="quantity_range" name="quantity_range">
+          <option value="">Valitse…</option>
+          <option value="1_10">1–10</option>
+          <option value="11_50">11–50</option>
+          <option value="51_200">51–200</option>
+          <option value="over_200">Yli 200</option>
+          <option value="unsure">En vielä tiedä</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="timeline">Suunniteltu käyttöönotto</label>
+        <select id="timeline" name="timeline">
+          <option value="">Valitse…</option>
+          <option value="asap">Mahdollisimman pian</option>
+          <option value="within_3_months">3 kuukauden kuluessa</option>
+          <option value="within_6_months">6 kuukauden kuluessa</option>
+          <option value="exploring">Selvitän vaihtoehtoja</option>
+        </select>
+      </div>
+    </div>
+  </details>
+
+  <div class="consents">
+    <label class="consent">
+      <input type="checkbox" name="privacy_consent" value="yes" required>
+      <span>Hyväksyn, että henkilötietojani käsitellään <a href="{{ site.privacy_url | relative_url }}">tietosuojaselosteen</a> mukaisesti, jotta minuun voidaan olla yhteydessä tämän kyselyn johdosta. <span class="req">*</span></span>
+    </label>
+    <p class="field-error" data-for="privacy_consent" hidden></p>
+    <label class="consent">
+      <input type="checkbox" name="marketing_consent" value="yes">
+      <span>Haluan vastaanottaa uutisia ja tarjouksia sähköpostitse (ei pakollinen).</span>
+    </label>
+  </div>
+
+  <button class="btn btn-lg" type="submit">Pyydä tarjous</button>
+  <noscript>
+    <p class="muted">Lomakkeen lähettäminen vaatii JavaScriptin. Voit myös kirjoittaa osoitteeseen <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
+  </noscript>
+</form>
+</div>
+<script src="{{ '/assets/js/contact-form.js' | relative_url }}" defer></script>

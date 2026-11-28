@@ -1,0 +1,19 @@
+---
+layout: default
+permalink: /yhteystiedot/
+title: Yhteystiedot – pyydä tarjous TEKTELIC-ratkaisuista
+description: Kerro hankkeestasi – autamme valitsemaan sopivat TEKTELIC LoRaWAN -yhdyskäytävät ja -anturit ja laadimme tarjouksen. Sähköposti info@0gbaltics.com.
+---
+<h1>Ota yhteyttä</h1>
+<p class="lead">Kerro meille hankkeestasi – autamme valitsemaan sopivan LoRaWAN-ratkaisun.</p>
+<div class="two-col">
+  <div>
+    {% include contact-form.html %}
+  </div>
+  <aside class="card">
+    <h2>Suora yhteys</h2>
+    <p><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+    <p>{{ site.legal_entity }}{% for line in site.legal_lines %}<br>{{ line }}{% endfor %}</p>
+    <p class="muted">TEKTELIC-tuotteiden operaattori ja integraattori Suomessa.</p>
+  </aside>
+</div>

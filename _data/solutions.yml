@@ -1,0 +1,71 @@
+- id: co2-seuranta
+  title: CO₂- ja sisäilman laadun seuranta
+  desc: Seuraa hiilidioksidipitoisuutta, lämpötilaa ja ilmankosteutta toimistoissa ja opetustiloissa TEKTELIC LoRaWAN -antureilla.
+  img: co2-seuranta.jpg
+  alt: Moderni toimistotila kasveineen
+  more: "Tilojen käyttöaste ja ilmanvaihdon tarve vaihtelevat päivän mittaan. Säännölliset CO₂-, lämpötila- ja kosteusmittaukset auttavat ymmärtämään, missä tiloissa ja mihin aikaan ilmanvaihtoon kannattaa kiinnittää erityistä huomiota. BREEZE- ja BREEZE-V-anturit mittaavat tilan ympäristöarvoja ja lähettävät tiedot LoRaWAN-verkon kautta yhdyskäytävälle, verkkopalvelimelle ja valitulle sovellukselle. BREEZE-V tunnistaa lisäksi läsnäolon PIR-anturilla. Tiedot osoittavat, missä ilmanvaihtoa on syytä arvioida tarkemmin – automaattinen ilmanvaihdon ohjaus edellyttää erillistä integraatiota rakennuksen järjestelmiin."
+  products: [breeze, breeze-v]
+  articles: [co2-seuranta-kouluissa-ja-toimistoissa, breeze-ja-breeze-v-erot]
+- id: tilojen-kayttoaste
+  title: Tilojen käyttöasteen seuranta
+  desc: Reaaliaikaista tietoa tilojen ja työpisteiden käytöstä, jotta tilat, siivous ja energiankulutus voidaan mitoittaa oikein.
+  img: tilojen-kayttoaste.jpg
+  alt: Avokonttori työpisteineen
+  products: [breeze-v, vivid-v2, vivid-v3]
+  articles: [breeze-ja-breeze-v-erot]
+- id: neuvotteluhuoneet
+  title: Neuvotteluhuoneiden varaus
+  desc: Neuvotteluhuoneiden läsnäolotiedot auttavat vapauttamaan käyttämättömät varaukset ja näyttämään huoneiden saatavuuden reaaliajassa.
+  img: neuvotteluhuoneet.jpg
+  alt: Ihmisiä yhteisen pöydän ääressä neuvotteluhuoneessa
+  products: [tempo, breeze-v]
+  articles: [breeze-ja-breeze-v-erot]
+- id: vuotojen-havaitseminen
+  title: Vesivuotojen havaitseminen
+  desc: Vesivuotojen varhainen havaitseminen palvelinhuoneissa, kellareissa ja tekniikkatiloissa kalliiden vahinkojen estämiseksi.
+  img: vuotojen-havaitseminen.jpg
+  alt: Putkisto tekniikkatilassa
+  products: [comfort]
+  articles: [vuotojen-havaitseminen-rakennuksissa]
+- id: kylmaketju
+  title: Kylmäketjun seuranta
+  desc: Jatkuva lämpötilan seuranta jääkaapeissa, pakastimissa ja kylmäketjussa automaattisella dokumentoinnilla ja hälytyksillä.
+  img: kylmaketju.jpg
+  alt: Kylmävaraston käytävä
+  products: [tundra]
+  articles: [lampotilan-ja-kylmaketjun-seuranta]
+- id: omaisuuden-seuranta
+  title: Omaisuuden seuranta
+  desc: Laitteiden, työkalujen ja kaluston sijainnin ja tilan seuranta sisällä ja ulkona katoamisten ja etsimiseen kuluvan ajan vähentämiseksi.
+  img: omaisuuden-seuranta.jpg
+  alt: Logistiikka-alue rekkoineen ja kontteineineen
+  products: [sparrow, stork, orca]
+  articles: [omaisuuden-seuranta-ble-ja-gnss]
+- id: tyoturvallisuus
+  title: Työntekijöiden sijainti ja turvahälytykset
+  desc: Yksin työskentelevien turvallisuus ja sijainnin seuranta hälytyspainikkeella ja ilmoituksilla teollisuusympäristössä.
+  img: tyoturvallisuus.jpg
+  alt: Työntekijä teollisuusympäristössä
+  products: [seal, seal-ex, robin, chickadee]
+  articles: []
+- id: maatalous
+  title: Maaperän ja maatalouden seuranta
+  desc: Maaperän kosteuden, lämpötilan ja ympäristöarvojen mittaus pelloilla kastelun ja sadon hallinnan tehostamiseksi.
+  img: maatalous.jpg
+  alt: Pelto
+  products: [kiwi]
+  articles: []
+- id: bms-integraatio
+  title: LoRaWAN-anturien integrointi rakennusautomaatioon (BMS)
+  desc: Täydennä rakennusautomaatiojärjestelmää (BMS) TEKTELICin langattomien anturien tiedoilla ja valitse hankkeeseen sopiva integraatioarkkitehtuuri.
+  img: bms-integraatio.jpg
+  alt: Valvomo monitoreineen
+  products: [breeze, comfort]
+  articles: []
+- id: yksityinen-lorawan
+  title: Yksityinen LoRaWAN-verkko
+  desc: Rakenna oma LoRaWAN-verkko KONA-yhdyskäytävillä, jotta antureille on turvallinen ja pitkän kantaman yhteys koko kohteessa.
+  img: yksityinen-lorawan.jpg
+  alt: Antennimasto
+  products: [kona-micro, kona-enterprise, kona-macro, kona-mega]
+  articles: [lorawan-yhdyskaytavan-valinta]

@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<article class="article" itemscope itemtype="https://schema.org/BlogPosting">
+  <p class="back"><a href="{{ '/blogi/' | relative_url }}">← {{ site.t.back_to_blog }}</a></p>
+  <h1 itemprop="headline">{{ page.title }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: '%d.%m.%Y' }}</time>{% if page.category %} · {{ page.category }}{% endif %}</p>
+  {%- if page.image %}
+  {%- assign hero = page.image %}
+  {%- unless hero contains '://' %}{% assign hero = hero | relative_url %}{% endunless %}
+  <img class="hero" src="{{ hero }}" alt="{{ page.image_alt | default: page.title | escape }}" itemprop="image">
+  {%- endif %}
+  <div class="prose" itemprop="articleBody">
+  {{ content }}
+  </div>
+  <aside class="cta">
+    <h2>{{ site.t.cta_title }}</h2>
+    <p>{{ site.t.cta_text }}</p>
+    <a class="btn" href="{{ site.contact_url | relative_url }}">{{ site.t.cta_button }}</a>
+  </aside>
+</article>

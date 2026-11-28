@@ -1,0 +1,25 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <img class="footer-logo" src="{{ '/assets/img/logo.webp' | relative_url }}" alt="TEKTELIC" width="311" height="85">
+      <p class="muted">{{ site.t.footer_tagline }}</p>
+      <p><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+    </div>
+    <div>
+      <h2>{{ site.t.footer_links }}</h2>
+      <ul>
+        {%- for item in site.nav %}
+        <li><a href="{{ item.url | relative_url }}">{{ item.label }}</a></li>
+        {%- endfor %}
+        <li><a href="{{ site.privacy_url | relative_url }}">{{ site.t.privacy }}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>{{ site.t.footer_operator }}</h2>
+      <p class="muted">{{ site.legal_entity }}
+      {%- for line in site.legal_lines %}<br>{{ line }}{% endfor %}</p>
+      <p class="muted"><a href="https://0gbaltics.com">0gbaltics.com</a></p>
+    </div>
+  </div>
+  <div class="wrap legal">© {{ 'now' | date: '%Y' }} {{ site.legal_entity }}. {{ site.t.copyright }}</div>
+</footer>

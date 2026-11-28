@@ -1,0 +1,35 @@
+---
+layout: default
+permalink: /ratkaisut/
+title: TEKTELIC-ratkaisut – LoRaWAN-seuranta rakennuksiin ja teollisuuteen
+description: TEKTELIC LoRaWAN -anturit ja -yhdyskäytävät sisäilman, vuotojen, kylmäketjun, omaisuuden ja henkilöstön seurantaan sekä BMS-integraatioon Suomessa.
+---
+<h1>Ratkaisumme</h1>
+<p class="lead">TEKTELIC LoRaWAN -anturit ja -yhdyskäytävät erilaisiin seuranta- ja valvontatehtäviin. Tarkka palvelin, sovellus ja yhteydet valitaan suunnitteluvaiheessa.</p>
+<nav class="chips" aria-label="Ratkaisut">
+{%- for s in site.data.solutions %}<a href="#{{ s.id }}">{{ s.title }}</a>{% endfor %}
+</nav>
+{%- for s in site.data.solutions %}
+<section class="solution" id="{{ s.id }}">
+  <img src="{{ '/assets/img/solutions/' | append: s.img | relative_url }}" alt="{{ s.alt }}" loading="lazy" width="600" height="400">
+  <div>
+    <h2>{{ s.title }}</h2>
+    <p>{{ s.desc }}</p>
+    {%- if s.more %}<p>{{ s.more }}</p>{% endif %}
+    {%- if s.products.size > 0 %}
+    <p class="tags"><strong>Liittyvät tuotteet:</strong>
+    {%- for slug in s.products %}{% for cat in site.data.products %}{% for it in cat.items %}{% if it.slug == slug %} <a href="{{ '/tuotteet/' | relative_url }}#{{ slug }}">{{ it.name }}</a>{% endif %}{% endfor %}{% endfor %}{% unless forloop.last %},{% endunless %}{% endfor %}</p>
+    {%- endif %}
+    {%- if s.articles.size > 0 %}
+    <p class="tags"><strong>Liittyvät artikkelit:</strong>
+    {%- for slug in s.articles %}{% for post in site.posts %}{% if post.slug == slug %} <a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% endif %}{% endfor %}{% unless forloop.last %};{% endunless %}{% endfor %}</p>
+    {%- endif %}
+    <p><a class="btn" href="mailto:{{ site.contact_email }}?subject={{ 'Konsultaatio: ' | append: s.title | uri_escape }}">Pyydä konsultaatiota</a></p>
+  </div>
+</section>
+{%- endfor %}
+<section class="cta cta-band">
+  <h2>Kiinnostaako jokin näistä ratkaisuista?</h2>
+  <p>Kirjoita meille – arvioimme tilanteesi yhdessä ja suosittelemme sopivinta lähestymistapaa.</p>
+  <a class="btn btn-lg" href="{{ '/yhteystiedot/' | relative_url }}">{{ site.t.cta_button }}</a>
+</section>

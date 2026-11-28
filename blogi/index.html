@@ -1,0 +1,30 @@
+---
+layout: default
+permalink: /blogi/
+title: Blogi – artikkeleita LoRaWANista ja IoT-anturiseurannasta
+description: Artikkeleita LoRaWANista, IoT-antureista ja langattomasta seurannasta Suomessa – oppaita, vertailuja ja vinkkejä TEKTELIC-laitteiden valintaan.
+---
+<h1>{{ site.t.blog }}</h1>
+<p class="lead">Artikkeleita LoRaWANista, IoT-antureista ja langattomasta seurannasta Suomessa.</p>
+{% if site.posts.size == 0 %}
+<div class="empty">
+  <h2>{{ site.t.empty_title }}</h2>
+  <p>{{ site.t.empty_text }}</p>
+</div>
+{% else %}
+<ul class="posts">
+  {%- for post in site.posts %}
+  <li class="post-card">
+    {%- if post.image %}
+    <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | relative_url }}" alt="" loading="lazy"></a>
+    {%- endif %}
+    <div>
+      <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d.%m.%Y' }}</time>{% if post.category %} · {{ post.category }}{% endif %}</p>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p>{{ post.description }}</p>
+      <a class="more" href="{{ post.url | relative_url }}">{{ site.t.read_more }} →</a>
+    </div>
+  </li>
+  {%- endfor %}
+</ul>
+{% endif %}
