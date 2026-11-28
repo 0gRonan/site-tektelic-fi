@@ -10,6 +10,7 @@ pages:
   "/meista/": /meist/
   "/yhteystiedot/": /kontakt/
   "/tietosuoja/": /privaatsuspoliitika/
+  "/jalleenmyyja/": /edasimuuja/
 posts:
   lorawan-yhdyskaytavan-valinta: /blogi/kuidas-valida-lorawan-luus/
   co2-seuranta-kouluissa-ja-toimistoissa: /blogi/co2-seire-koolides-ja-kontorites/

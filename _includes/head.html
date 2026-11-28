@@ -119,13 +119,12 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Product",
+  "@type": "WebPage",
   "name": {{ page.product_name | jsonify }},
   "description": {{ page_desc | strip_html | normalize_whitespace | jsonify }},
-  "image": [{{ img_src | jsonify }}],
   "url": {{ canonical | jsonify }},
-  "brand": { "@type": "Brand", "name": "TEKTELIC" },
-  "manufacturer": { "@type": "Organization", "name": "TEKTELIC Communications Inc.", "url": "https://tektelic.com/" },
+  "primaryImageOfPage": {{ img_src | jsonify }},
+  "image": {{ img_src | jsonify }},
   "inLanguage": {{ site.lang | jsonify }}
 }
 </script>

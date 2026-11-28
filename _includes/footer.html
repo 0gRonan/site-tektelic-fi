@@ -11,6 +11,9 @@
         {%- for item in site.nav %}
         <li><a href="{{ item.url | relative_url }}">{{ item.label }}</a></li>
         {%- endfor %}
+        {%- if site.distributor_url %}
+        <li><a href="{{ site.distributor_url | relative_url }}">{{ site.t.distributor }}</a></li>
+        {%- endif %}
         <li><a href="{{ site.privacy_url | relative_url }}">{{ site.t.privacy }}</a></li>
       </ul>
     </div>

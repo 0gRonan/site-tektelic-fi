@@ -18,7 +18,7 @@ layout: default
     <div class="product-media"><img src="{{ img }}" alt="{{ item.name }}" width="600" height="600"></div>
     <div class="product-summary">
       <p class="eyebrow">{{ category.title }}</p>
-      <h1>{{ item.name }}</h1>
+      <h1>{{ page.title }}</h1>
       <p class="lead">{{ item.desc }}</p>
       <p class="actions">
         <a class="btn btn-lg" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a>
@@ -26,6 +26,18 @@ layout: default
       </p>
     </div>
   </div>
+
+
+  <section class="block" id="hintatiedustelu">
+    <h2>Hintatiedustelu (price on request)</h2>
+    {%- if category.id == 'yhdyskaytavat' %}
+    <p>TEKTELIC {{ item.name }} LoRaWAN-yhdyskäytävän (gateway) hinta on saatavilla hintatiedustelulla (price on request / quote), mallin, radiokokoonpanon ja asennuksen laajuuden mukaan. Emme julkaise yleistä hinnastoa emmekä pidä verkkokauppaa — laadimme tarjouksen hankkeenne mukaan.</p>
+    <p>Yhdyskäytävän valinnassa katso myös artikkeli <a href="{{ '/blogi/lorawan-yhdyskaytavan-valinta/' | relative_url }}">LoRaWAN-yhdyskäytävän valinta hankkeeseen Suomessa</a>.</p>
+    {%- else %}
+    <p>TEKTELIC {{ item.name }} -tuotteen hinta on saatavilla hintatiedustelulla (price on request / quote). Emme julkaise yleistä hinnastoa — tarkennamme mallin ja laadimme tarjouksen kohteenne mukaan.</p>
+    {%- endif %}
+    <p><a class="btn" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a></p>
+  </section>
 
   <section class="block" id="specs">
     <h2>Tekniset tiedot</h2>

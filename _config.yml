@@ -15,6 +15,7 @@ baseurl: ''
 main_site: https://tektelic.fi
 contact_url: /yhteystiedot/
 privacy_url: /tietosuoja/
+distributor_url: /jalleenmyyja/
 legal_entity: E2Technologies OÜ
 legal_lines:
 - Rekisterikoodi 17321777
@@ -48,6 +49,7 @@ t:
   footer_links: Linkit
   footer_operator: Operaattori
   privacy: Tietosuojaseloste
+  distributor: TEKTELIC-jälleenmyyjä
   copyright: TEKTELIC on valmistajan tavaramerkki. Kaikki oikeudet pidätetään.
   not_found: Sivua ei löytynyt.
 permalink: /blogi/:title/
