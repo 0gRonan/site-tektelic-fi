@@ -2,9 +2,6 @@
 # GENEROITU: product_pages_src/gen_product_pages.py - älä muokkaa käsin.
 kona-micro:
   official: https://tektelic.com/products/gateways/kona-micro-iot-gateway/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-KONA-Micro-Spec-Sheet_Jun-26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -55,9 +52,6 @@ kona-micro:
   - kona-macro-ex
 kona-enterprise:
   official: https://tektelic.com/products/gateways/kona-enterprise-gateway/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC_KONA_Enterprise_Spec-Sheet-2.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -108,9 +102,6 @@ kona-enterprise:
   - kona-macro-ex
 kona-macro:
   official: https://tektelic.com/products/gateways/kona-macro-iot-gateway/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/KONA-Macro-IoT-Gateway_16.11.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -161,9 +152,6 @@ kona-macro:
   - kona-macro-ex
 kona-macro-ex:
   official: https://tektelic.com/products/gateways/kona-macro-ex/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC_KONA_MacroEx_Spec-Sheet.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -222,11 +210,6 @@ kona-macro-ex:
   - kona-mega
 kona-mega:
   official: https://tektelic.com/products/gateways/kona-mega-iot-gateway/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC_Kona-Mega_32-channel-specs-2_nov26.pdf
-    label: KONA Mega 32-kanavainen (EU868, IN865, AU915, AS923, KR920, JP923, BR915)
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC_Kona-Mega_64-channel-specs-2_Nov26.pdf
-    label: KONA Mega 64-kanavainen (US915)
   groups:
   - title: Yleistiedot
     rows:
@@ -278,9 +261,6 @@ kona-mega:
   note: Alla merkityt tiedot koskevat 32-kanavaista versiota (EU868 ja muut aluekohtaiset suunnitelmat).
 kona-mega-ex:
   official: https://tektelic.com/products/gateways/kona-mega-ex-iot-gateway/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKELIC_KONA_Mega_Ex_EU_specs.pdf
-    label: KONA Mega Ex (EU)
   groups:
   - title: Yleistiedot
     rows:
@@ -335,9 +315,6 @@ kona-mega-ex:
   - kona-macro-ex
 breeze:
   official: https://tektelic.com/products/sensors/breeze-co2-smart-room-sensor/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC_BREEZE_Specs-Sheet_Apr-26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -398,9 +375,6 @@ breeze:
   - vivid-v2
 breeze-v:
   official: https://tektelic.com/products/sensors/breeze-v-occupancy-sensor/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC_BREEZE-V_Specs-Sheet_Apr-26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -463,11 +437,6 @@ breeze-v:
   - tempo
 comfort:
   official: https://tektelic.com/products/sensors/comfort-v2-base-smart-room-sensor/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-COMFORT-v2_Spec-Sheet_Apr-26.pdf
-    label: ''
-  - url: https://tektelic.com/wp-content/uploads/COMFORT-v2-Leak-Detection_specs-2_Mar.26.pdf
-    label: COMFORT v2 -vuodonilmaisinversio (3 m köysi / 1,5 m anturi)
   groups:
   - title: Yleistiedot
     rows:
@@ -524,9 +493,6 @@ comfort:
   - vivid-v2
 tundra:
   official: https://tektelic.com/products/sensors/tundra-iot-cold-chain-monitoring-sensor/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-TUNDRA-Spec-Sheet_Sep-26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -583,9 +549,6 @@ tundra:
   - vivid-v2
 vivid-v2:
   official: https://tektelic.com/products/sensors/vivid-v2-pir-smart-room-sensor/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-VIVID-v2-Spec-Sheet_Apr-26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -642,9 +605,6 @@ vivid-v2:
   - comfort
 vivid-v3:
   official: https://tektelic.com/products/sensors/vivid-v3-pir-smart-room-sensor/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-VIVID-v3-Spec-Sheet_04.26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -705,9 +665,6 @@ vivid-v3:
   - comfort
 kiwi:
   official: https://tektelic.com/products/sensors/kiwi-iot-agriculture-sensor/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-KIWI-Spec-Sheet-Apr-26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -768,9 +725,6 @@ kiwi:
   - tundra
 sparrow:
   official: https://tektelic.com/products/sensors/sparrow-enterprise-asset-tracker/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTLIC-SPARROW-Spec-Sheet-_Apr-26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -825,9 +779,6 @@ sparrow:
   - robin
 stork:
   official: https://tektelic.com/products/sensors/stork-asset-tracker/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-STORK-Spec-Sheet_27_Oct_26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -884,9 +835,6 @@ stork:
   - robin
 orca:
   official: https://tektelic.com/products/sensors/orca-industrial-gps-asset-tracker/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-ORCA-Spec-Sheet_Apr-26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -941,9 +889,6 @@ orca:
   - robin
 chickadee:
   official: https://tektelic.com/products/sensors/chickadee-wearable-badge-tracker/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-CHICKADEE-Spec-Sheet-_Mar26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -1002,9 +947,6 @@ chickadee:
   - sparrow
 robin:
   official: https://tektelic.com/products/sensors/robin-outdoor-panic-button/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-ROBIN-Spec-Sheet_Apr-26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -1061,9 +1003,6 @@ robin:
   - sparrow
 seal:
   official: https://tektelic.com/products/sensors/seal-wearable-gps-tracker/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-SEAL-Spec-Sheet_Apr-26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -1122,9 +1061,6 @@ seal:
   - sparrow
 seal-ex:
   official: https://tektelic.com/products/sensors/seal-ex-wearable-atex-safety-gps-tracker/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/SEAL-Ex_Werable-GPS-Tracker_Spec-Sheet-Nov-26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -1185,9 +1121,6 @@ seal-ex:
   - sparrow
 memo:
   official: https://tektelic.com/products/sensors/memo-multi-purpose-display-tablet/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-MEMO-Spec-Sheet_May-26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:
@@ -1241,9 +1174,6 @@ memo:
   - tempo
 tempo:
   official: https://tektelic.com/products/sensors/tempo-meeting-room-display-tablet/
-  datasheets:
-  - url: https://tektelic.com/wp-content/uploads/TEKTELIC-TEMPO-Spec-Sheet_May-26.pdf
-    label: ''
   groups:
   - title: Yleistiedot
     rows:

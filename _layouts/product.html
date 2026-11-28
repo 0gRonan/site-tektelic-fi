@@ -21,10 +21,9 @@ layout: default
       <h1>{{ item.name }}</h1>
       <p class="lead">{{ item.desc }}</p>
       <p class="actions">
-        <a class="btn btn-lg btn-ds" href="{{ ps.datasheets[0].url }}" target="_blank" rel="noopener">Tietolehti (PDF)</a>
-        <a class="btn-ghost" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a>
+        <a class="btn btn-lg" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a>
+        <a class="btn-ghost" href="{{ ps.official }}" target="_blank" rel="noopener">TEKTELICin virallinen tuotesivu →</a>
       </p>
-      <p class="muted small">Valmistajan virallinen tietolehti (datasheet, PDF, englanniksi) – avautuu tektelic.com-sivustolla.</p>
     </div>
   </div>
 
@@ -41,18 +40,9 @@ layout: default
       </tbody>
       {%- endfor %}
     </table>
-    <p class="muted small">Tiedot on poimittu TEKTELICin virallisista tietolehdistä (englanniksi). Tekniset tiedot voivat muuttua – ajantasainen versio on valmistajan tietolehdessä; aluekohtainen malli ja kokoonpano selvitetään hankkeen alussa.</p>
+    <p class="muted small">Tiedot on poimittu TEKTELICin virallisista materiaaleista. Tekniset tiedot voivat muuttua; aluekohtainen malli ja kokoonpano selvitetään hankkeen alussa.</p>
   </section>
 
-  <section class="block ds-box" id="datasheet">
-    <h2>Tietolehti ja viralliset materiaalit</h2>
-    <ul class="ds-list">
-      {%- for d in ps.datasheets %}
-      <li><a class="btn btn-ds" href="{{ d.url }}" target="_blank" rel="noopener">Tietolehti (PDF)</a>{% if d.label != '' %} <span>{{ d.label }}</span>{% else %} <span>{{ item.name }} – tietolehti (PDF, englanniksi)</span>{% endif %}</li>
-      {%- endfor %}
-      <li><a class="btn-ghost" href="{{ ps.official }}" target="_blank" rel="noopener">TEKTELICin virallinen tuotesivu →</a></li>
-    </ul>
-  </section>
 
   {%- assign has_sol = false -%}
   {%- capture sol_html -%}

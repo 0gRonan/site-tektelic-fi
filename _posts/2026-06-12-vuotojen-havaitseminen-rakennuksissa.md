@@ -31,7 +31,6 @@ Vuotoanturi tai vuotojohto ei sellaisenaan ole kokonaisratkaisu – tarvitaan Lo
 ## Lähteet
 
 - [COMFORT v2 (Base Smart Room Sensor)](https://tektelic.com/products/sensors/comfort-v2-base-smart-room-sensor/)
-- [COMFORT v2 -käyttöopas (englanniksi)](https://tektelic.com/wp-content/uploads/TEKTELIC_COMFORT_v2_UG_v3.1.pdf)
 
 ## Aiheeseen liittyvää
 

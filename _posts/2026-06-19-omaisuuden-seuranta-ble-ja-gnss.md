@@ -30,10 +30,10 @@ Seurantalaitteet tuottavat sijaintitietoa, mutta kartan, geoaitojen (vyöhykkeid
 
 ## Lähteet
 
-- [Omaisuuden seurannan ratkaisut](https://tektelic.com/wp-content/uploads/TEKTELIC_Asset-Tracking_Solutions_Spec-Sheet.pdf)
-- [SPARROW](https://tektelic.com/wp-content/uploads/TEKTLIC-SPARROW-Spec-Sheet-_Apr-26.pdf)
-- [STORK](https://tektelic.com/wp-content/uploads/TEKTELIC-STORK-Spec-Sheet_May-26.pdf)
-- [ORCA](https://tektelic.com/wp-content/uploads/TEKTELIC-ORCA-Spec-Sheet_Apr-26.pdf)
+- [Omaisuuden seurantaratkaisu (TEKTELIC)](https://tektelic.com/products/solutions/asset-tracking-solution/)
+- [SPARROW (TEKTELICin virallinen tuotesivu)](https://tektelic.com/products/sensors/sparrow-enterprise-asset-tracker/)
+- [STORK (TEKTELICin virallinen tuotesivu)](https://tektelic.com/products/sensors/stork-asset-tracker/)
+- [ORCA (TEKTELICin virallinen tuotesivu)](https://tektelic.com/products/sensors/orca-industrial-gps-asset-tracker/)
 
 ## Aiheeseen liittyvää
 

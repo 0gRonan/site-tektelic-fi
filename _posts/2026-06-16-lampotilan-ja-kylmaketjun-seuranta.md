@@ -30,8 +30,7 @@ Matalien lämpötilojen tarkkaan mittaamiseen tarvitaan sopiva ulkoinen anturi s
 
 ## Lähteet
 
-- [TUNDRA-tietolehti](https://tektelic.com/wp-content/uploads/TEKTELIC-TUNDRA-Spec-Sheet_May-26.pdf)
-- [TUNDRA-kylmäketjun ulkoinen anturi](https://tektelic.com/wp-content/uploads/TUNDRA-Cold-Chain-Monitoring-External-Probe.pdf)
+- [TUNDRA (TEKTELICin virallinen tuotesivu)](https://tektelic.com/products/sensors/tundra-iot-cold-chain-monitoring-sensor/)
 
 ## Aiheeseen liittyvää
 

@@ -156,14 +156,10 @@ body{font-variant-numeric:lining-nums}
 .product-summary h1{margin-top:.1em}
 .product-summary .lead{margin-bottom:22px}
 .small{font-size:14px}
-.btn-ds::before{content:"\2193";display:inline-block;margin-right:8px;font-weight:700}
 .spec-table{width:100%;border-collapse:collapse;font-size:16px;margin:8px 0 12px}
 .spec-table th,.spec-table td{border-bottom:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top}
 .spec-table tbody th[scope=row]{width:34%;font-weight:600;color:var(--ink);background:var(--soft)}
 .spec-table .spec-group th{background:var(--accent);color:var(--primary);font-size:14px;text-transform:uppercase;letter-spacing:.06em;border-bottom:none}
-.ds-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.ds-list li{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.ds-list .btn{white-space:normal}
 .link-list{margin:0;padding-left:1.2em}
 .link-list li{margin:.3em 0}
 .card .card-img{display:block}

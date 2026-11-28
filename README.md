@@ -50,7 +50,7 @@ Operator: **E2Technologies OÜ**. Registry code 17321777, Lõõtsa tn 5, Lasnam�
 ## Product pages (fiche produit)
 
 - One page per product: `/tuotteet/<slug>/` (layout `_layouts/product.html`, data `_data/product_specs.yml`). Cards on `/tuotteet/`, the home page, the solutions page and the blog 'Tuote:' links point to them.
-- Specs, datasheet and official page URLs come ONLY from tektelic.com (official product pages + datasheet PDFs, checked 28/11/2026). The datasheets are **linked, not rehosted** (all return 200 `application/pdf`). Unverifiable specs are omitted.
-- Regenerate with `/workspace/blogs/.venv/bin/python /workspace/blogs/product_pages_src/gen_product_pages.py` (writes the overlays), then `build_site_fi.py`. `check_site.py` validates cards, pages, datasheets, anchors and links (local build or live).
+- Specs and official page URLs come ONLY from tektelic.com (official product pages + datasheets, checked 28/11/2026). Unverifiable specs are omitted. **Datasheet PDFs are not published or linked** on the site for now (Eric, 28/11/2026: no downloads yet). A link to the official tektelic.com product page is kept.
+- Regenerate with `/workspace/blogs/.venv/bin/python /workspace/blogs/product_pages_src/gen_product_pages.py` (writes the overlays), then `build_site_fi.py`. `check_site.py` validates cards, pages, anchors, links and the absence of `.pdf` hrefs (local build or live).
 - JSON-LD `Product` (no price/rating) + `BreadcrumbList`; product URLs are in `sitemap.xml`; `launched: false` still applies (noindex).
 - Finnish copy for labels/units needs native proofreading before launch.
