@@ -1,0 +1,28 @@
+# EU-relevant accessories (official EN names / SKUs). No NA 900–930 MHz antennas.
+# Datasheet buttons stay behind site.datasheet_request (off until n8n is ready).
+groups:
+- id: poe
+  title: {et: "PoE ja toide", fi: "PoE ja virransyöttö"}
+  items:
+  - {id: t0004149, sku: "T0004149", name: "PoE Splitter 12 V / 1 A"}
+  - {id: t0005480, sku: "T0005480", name: "Indoor 55 W Passive PoE Injector"}
+  - {id: t0006917, sku: "T0006917", name: "Outdoor 60 W PoE Injector"}
+  - {id: n10001599, sku: "N10001599", name: "Carrier PoE Gigabit Adapter 55 V"}
+- id: antennas
+  title: {et: "Antennid", fi: "Antennit"}
+  items:
+  - {id: t0004619, sku: "T0004619", name: "Omni 860–870 MHz 6 dBi"}
+  - {id: t0005419, sku: "T0005419", name: "Omni 860–870 MHz 2,5 dBi"}
+  - {id: t0005195, sku: "T0005195", name: "Omni LTE 698–960 / 1710–2690 MHz"}
+  - {id: t0005536, sku: "T0005536", name: "Omni 860–930 MHz 8 dBi"}
+  - {id: t0007265, sku: "T0007265", name: "Omni 860–930 MHz 8 dBi", note: {et: "Samale SKU-le on ka Dual Band andmeleht.", fi: "Samalle SKU:lle on myös Dual Band -tietolehti."}}
+  - {id: t0007468, sku: "T0007468", name: "Omni 860–930 MHz 2,5 dBi"}
+  - {id: t0007469, sku: "T0007469", name: "Omni 860–930 MHz 6 dBi", note: {et: "Samale SKU-le on ka Dual Band andmeleht.", fi: "Samalle SKU:lle on myös Dual Band -tietolehti."}}
+- id: cables
+  title: {et: "Kaablid", fi: "Kaapelit"}
+  items:
+  - {id: t0005196, sku: "T0005196", name: "RF Superflex Cable"}
+- id: beacons
+  title: {et: "Majakad", fi: "Majakat"}
+  items:
+  - {id: ble-beacon, sku: "", name: "TEKTELIC BLE Beacon"}

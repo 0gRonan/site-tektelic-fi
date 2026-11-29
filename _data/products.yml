@@ -1,4 +1,4 @@
-# Tuotekatalogi (kategoria -> tuotteet). Kuvaukset mukautettu tektelic.lv / tektelic.lt -sivustoilta.
+# Tuotekatalogi (kategoria -> tuotteet). Kuvaukset mukautettu tektelic.com-sivuston virallisista tuotesivuista / tietolehdistä.
 - id: yhdyskaytavat
   title: LoRaWAN-yhdyskäytävät
   lead: KONA-sarjan yhdyskäytävät siirtävät anturien tiedot verkkopalvelimelle – sisätiloihin, ulkokäyttöön ja räjähdysvaarallisiin tiloihin.
@@ -9,9 +9,10 @@
   - {slug: kona-macro-ex, name: "KONA Macro Ex", desc: "Teollisuuskäyttöön suunniteltu LoRaWAN-yhdyskäytävä, jonka valmistaja ilmoittaa ATEX Zone 1 -suojauksen."}
   - {slug: kona-mega, name: "KONA Mega", desc: "EU868-yhdyskäytävä usean antennin vastaanotolla ja IP67-kotelolla tiheisiin LoRaWAN-anturiverkkoihin."}
   - {slug: kona-mega-ex, name: "KONA Mega Ex", desc: "EU868-yhdyskäytävä IP67-kotelolla ja valmistajan ilmoittamalla ATEX/IECEx Zone 2 ja 22 -suojauksella."}
+  - {slug: kona-photon, name: "KONA Photon Gen 2", desc: "Aurinkovoimainen LoRaWAN-yhdyskäytävä ulkokäyttöön: sisäinen akku, matkaviestinyhteys ja GPS autonomisiin etäasennuksiin."}
 - id: anturit
   title: Ympäristö- ja läsnäoloanturit
-  lead: Anturit ilmanlaadun, lämpötilan, kosteuden, vuotojen, maaperän ja tilankäytön seurantaan.
+  lead: Anturit ilmanlaadun, lämpötilan, kosteuden, vuotojen, maaperän ja tilankäytön seurantaan sekä älytermostaatti.
   items:
   - {slug: breeze, name: "BREEZE", desc: "Sisätilojen CO₂-anturi lämpötilan, kosteuden, valaistuksen ja ilmanpaineen seurantaan."}
   - {slug: breeze-v, name: "BREEZE-V", desc: "Sisätilojen CO₂- ja ympäristöanturi, jossa on PIR-läsnäolon tunnistus."}
@@ -20,6 +21,8 @@
   - {slug: vivid-v2, name: "VIVID v2", desc: "LoRaWAN-anturi, joka tunnistaa työpisteiden läsnäolon lämpökuvauksella ja mittaa lämpötilaa, kosteutta ja valoa."}
   - {slug: vivid-v3, name: "VIVID v3", desc: "LoRaWAN-anturi tilojen läsnäolon ja liikkeen tunnistukseen PIR-tekniikalla sekä lämpötilan, kosteuden ja valon mittaukseen."}
   - {slug: kiwi, name: "KIWI", desc: "LoRaWAN-anturi maaperän kosteusjännitteen, maaperän lämpötilan ja ympäristön olosuhteiden seurantaan."}
+  - {slug: clover, name: "CLOVER", desc: "LoRaWAN-anturi maaperän kosteuden, maaperän lämpötilan sekä ympäristön lämpötilan, kosteuden ja valaistuksen seurantaan."}
+  - {slug: harmony, name: "HARMONY", desc: "LoRaWAN-termostaatti, joka mittaa CO₂:ta, lämpötilaa, kosteutta ja valaistusta sekä ohjaa lämmitystä ja ilmanvaihtoa."}
 - id: seuranta
   title: Omaisuuden ja henkilöstön seuranta
   lead: Seurantalaitteet ja tunnisteet sijainnin seurantaan sisällä ja ulkona, myös henkilöturvallisuuden ratkaisut.
@@ -27,8 +30,11 @@
   - {slug: sparrow, name: "SPARROW", desc: "Yhdistää LoRaWANin ja BLE:n omaisuuden sijainnin seurantaan sisätiloissa; toimii seurantalaitteena tai majakkana."}
   - {slug: stork, name: "STORK", desc: "LoRaWAN-seurantalaite omaisuudelle: GNSS-, BLE- ja Wi-Fi-skannaus sisällä ja ulkona."}
   - {slug: orca, name: "ORCA", desc: "LoRaWAN-GPS-seurantalaite konttien, kuljetusten ja teollisuuslaitteiden sijainnin seurantaan."}
+  - {slug: pelican, name: "PELICAN", desc: "Kestävä LoRaWAN- ja BLE-omaisuusseurantalaite, joka toimii seurantalaitteena tai majakkana."}
+  - {slug: pelican-ex, name: "PELICAN Ex", desc: "Kestävä LoRaWAN- ja BLE-omaisuusseurantalaite vaarallisiin tiloihin, valmistajan ilmoittamalla ATEX Zone 1/21 -merkinnällä."}
   - {slug: chickadee, name: "CHICKADEE", desc: "LoRaWAN-tunniste henkilöstön ja omaisuuden seurantaan GNSS-, BLE- ja Wi-Fi-skannauksella."}
   - {slug: robin, name: "ROBIN", desc: "LoRaWAN- ja BLE-laite hälytyspainikkeella, liiketunnistuksella ja mukautettavalla sijaintiviestinnällä."}
+  - {slug: finch, name: "FINCH", desc: "Kompakti sisätilojen LoRaWAN- ja BLE-hälytyspainike sijaintiraportilla sekä seuranta- tai majakkatilalla."}
   - {slug: seal, name: "SEAL", desc: "LoRaWAN-GPS-seurantalaite BLE:llä, SOS-painikkeella ja kaatumisen tunnistuksella henkilöstön seurantaan."}
   - {slug: seal-ex, name: "SEAL Ex", desc: "Puettava LoRaWAN-GPS-seurantalaite SOS-painikkeella ja valmistajan ilmoittamalla ATEX Zone 1 -suojauksella."}
 - id: nayttoratkaisut
@@ -37,3 +43,8 @@
   items:
   - {slug: memo, name: "MEMO", desc: "LoRaWAN E-Ink -kosketusnäyttö mukautettujen ilmoitusten, ohjeiden ja tietojen näyttämiseen tiloissa."}
   - {slug: tempo, name: "TEMPO", desc: "LoRaWAN E-Ink -kosketusnäyttö neuvotteluhuoneiden varaukseen, vapaana olon näyttämiseen ja tilankäytön seurantaan."}
+- id: puettavat
+  title: Puettavat seurantolaitteet
+  lead: Puettavat LoRaWAN-laitteet fysiologisten suureiden seurantaan. Tekniset tiedot perustuvat valmistajan tietolehteen.
+  items:
+  - {slug: ebeat, name: "eBeat", desc: "Puettava LoRaWAN-laite ihon lämpötilan, pulssin, SpO₂:n, hengitystaajuuden ja sykkeen vaihtelun seurantaan."}

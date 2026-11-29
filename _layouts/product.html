@@ -22,10 +22,14 @@ layout: default
       <p class="lead">{{ item.desc }}</p>
       <p class="actions">
         <a class="btn btn-lg" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a>
+        {%- if site.datasheet_request and site.data.datasheets[pid] %}
+        <a class="btn-ghost" href="#tuotekortti">Lähetä tuotekortti</a>
+        {%- endif %}
         <a class="btn-ghost" href="{{ ps.official }}" target="_blank" rel="noopener">TEKTELICin virallinen tuotesivu →</a>
       </p>
     </div>
   </div>
+
 
 
   <section class="block" id="hintatiedustelu">

@@ -1,0 +1,34 @@
+# Public-safe flags only. Drive file ids are NOT published.
+# Button is shown when the key is true. .fi currently serves official EN
+# until PRODUCT_SPEC_SHEETS_FI exists (backend mapping, not this file).
+
+kona-micro: true
+kona-enterprise: true
+kona-macro: true
+kona-macro-ex: true
+kona-mega: true
+kona-mega-ex: true
+breeze: true
+breeze-v: true
+comfort: true
+tundra: true
+vivid-v2: true
+vivid-v3: true
+kiwi: true
+sparrow: true
+stork: true
+orca: true
+chickadee: true
+robin: true
+seal: true
+seal-ex: true
+memo: true
+tempo: true
+kona-photon: true
+clover: true
+harmony: true
+pelican: true
+pelican-ex: true
+finch: true
+ebeat: true
+accessories: true

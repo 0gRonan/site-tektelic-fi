@@ -49,7 +49,7 @@ kona-micro:
   - kona-enterprise
   - kona-macro
   - kona-mega
-  - kona-macro-ex
+  - kona-photon
 kona-enterprise:
   official: https://tektelic.com/products/gateways/kona-enterprise-gateway/
   groups:
@@ -99,7 +99,7 @@ kona-enterprise:
   - kona-micro
   - kona-macro
   - kona-mega
-  - kona-macro-ex
+  - kona-photon
 kona-macro:
   official: https://tektelic.com/products/gateways/kona-macro-iot-gateway/
   groups:
@@ -149,7 +149,7 @@ kona-macro:
   - kona-micro
   - kona-enterprise
   - kona-mega
-  - kona-macro-ex
+  - kona-photon
 kona-macro-ex:
   official: https://tektelic.com/products/gateways/kona-macro-ex/
   groups:
@@ -257,7 +257,7 @@ kona-mega:
   - kona-micro
   - kona-enterprise
   - kona-macro
-  - kona-macro-ex
+  - kona-photon
   note: Alla merkityt tiedot koskevat 32-kanavaista versiota (EU868 ja muut aluekohtaiset suunnitelmat).
 kona-mega-ex:
   official: https://tektelic.com/products/gateways/kona-mega-ex-iot-gateway/
@@ -313,6 +313,57 @@ kona-mega-ex:
   - kona-enterprise
   - kona-macro
   - kona-macro-ex
+kona-photon:
+  official: https://tektelic.com/products/gateways/kona-photon/
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: Lataus −30 °C … +50 °C; purkaus −40 °C … +60 °C
+    - k: Käyttökosteus
+      v: 10–100 % (tiivistyvä)
+    - k: Mitat
+      v: '95 W: 970 x 540 x 120 mm; 50 W: 550 x 540 x 120 mm (ilman kiinnitystä)'
+    - k: Paino
+      v: '95 W: 21 kg; 50 W: 16 kg'
+    - k: Virransyöttö
+      v: Aurinkopaneeli sisäisellä akulla; sisäinen akku 90 h; 5000 lataussykliä
+    - k: Tehonkulutus
+      v: 2,5 W
+    - k: Asennus
+      v: Tolppa, seinä, masto / rakennus
+    - k: Lisäominaisuudet
+      v: Kestää 150 km/h tuulen; integroitu ylijännite- ja salamointi-suojaus
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: Kaikki maailmanlaajuiset ISM-kaistat (US915, EU868, AU915, AS923)
+    - k: Vastaanotto / lähetys
+      v: Aikajakodupleksi 8 Rx / 1 Tx
+    - k: Lähetysteho
+      v: 14–27 dBm
+    - k: Vastaanoton herkkyys
+      v: −141 dBm (SF12, 293 bits/s)
+    - k: Matkaviestinyhteys
+      v: Integroitu modeemi; sisäiset antennit, valinnainen ulkoinen antenni; N-tyyppi integroidulla ylijännitesuojalla
+    - k: LoRa-antenni
+      v: Ulkoinen antenni, N-tyyppi integroidulla ylijännitesuojalla
+    - k: GPS-antenni
+      v: Sisäänrakennettu GPS sisäisellä antennilla
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED 2014/53/EU), FCC, ISED
+    - k: Turvallisuus
+      v: UL / CSA / EN / IEC 62368-1
+  related:
+  - kona-micro
+  - kona-enterprise
+  - kona-macro
+  - kona-mega
+  note: Tämän sivun tekniset tiedot perustuvat KONA Photon Gen 2 -tietolehteen. Jatkuva saatavuus riippuu auringonsäteilystä ja ympäristön lämpötilasta.
 breeze:
   official: https://tektelic.com/products/sensors/breeze-co2-smart-room-sensor/
   groups:
@@ -371,8 +422,8 @@ breeze:
   related:
   - breeze-v
   - comfort
+  - harmony
   - tundra
-  - vivid-v2
 breeze-v:
   official: https://tektelic.com/products/sensors/breeze-v-occupancy-sensor/
   groups:
@@ -488,9 +539,9 @@ comfort:
       v: IEC 62368-1
   related:
   - breeze
+  - harmony
   - breeze-v
   - tundra
-  - vivid-v2
 tundra:
   official: https://tektelic.com/products/sensors/tundra-iot-cold-chain-monitoring-sensor/
   groups:
@@ -719,10 +770,129 @@ kiwi:
     - k: Turvallisuus
       v: IEC 62368-1
   related:
+  - clover
   - breeze
   - breeze-v
   - comfort
+clover:
+  official: https://tektelic.com/products/sensors/clover-agriculture-sensor/
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −20 °C … +60 °C
+    - k: Käyttökosteus
+      v: 0–100 % (tiivistyvä)
+    - k: Mitat
+      v: 120 x 90 x 161 mm (anturi piikkien kanssa)
+    - k: Paino
+      v: 224 g (paristojen kanssa)
+    - k: Paristo
+      v: 1 x C-Cell LTC (8500 mAh)
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '11 vuotta (15 min / SF7)
+
+        7 vuotta (15 min / SF10, EU868)
+
+        5 vuotta (15 min / SF10, US915)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 22 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.2
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: Maaperän kosteus
+      v: 1322 kHz–1402 kHz (120 % GWC–0 % GWC); ±1 kHz (10 % GWC)
+    - k: Maaperän lämpötila
+      v: −15 °C … +60 °C; ±2 °C
+    - k: Lämpötila
+      v: '−20…0 °C: ±0,5 °C; 0…60 °C: ±0,3 °C'
+    - k: Ilmankosteus
+      v: '0–100 %; ±4 % (20–80 %: ±2 %)'
+    - k: Valoisuus
+      v: 0–65 535 lux
+    - k: MCU-lämpötila
+      v: −20…60 °C; ±5 °C
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - kiwi
+  - breeze
+  - breeze-v
+  - comfort
+harmony:
+  official: https://tektelic.com/products/sensors/harmony-smart-lorawan-thermostat/
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP30
+    - k: Käyttölämpötila
+      v: 0 °C … 55 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 104 x 90 x 24 mm
+    - k: Virransyöttö
+      v: 100–240 VAC
+    - k: Asennus
+      v: Seinäasennus (tavallinen termostaattirasia)
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 23 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A ja Class C
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: CO₂
+      v: 400–5000 ppm; ±100 ppm + 10 %
+    - k: Lämpötila
+      v: 0…55 °C; ±0,2 °C
+    - k: Ilmankosteus
+      v: 0–100 %; ±2 %
+    - k: Valoisuus
+      v: 5–1000 lux
+    - k: Ohjauslähtö
+      v: Rele (AC) ja analoginen 0–10 V
+  - title: Näyttö
+    rows:
+    - k: Näyttö
+      v: 3,5″ LCD (tila, nykyinen lämpötila ja kosteus, lämpötila-asetus, toimintatila, puhallinnopeus, päivämäärä ja aika)
+    - k: Painikkeet
+      v: Virta, lämpötila ylös/alas, tila, puhallinnopeus
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - breeze
+  - comfort
+  - breeze-v
   - tundra
+  note: Tämän sivun tekniset tiedot perustuvat HARMONY-tietolehteen (virransyöttö 100–240 VAC, marraskuu 2026). Valmistajalla on myös erillinen 24 VAC -versio (erillinen tietolehti).
 sparrow:
   official: https://tektelic.com/products/sensors/sparrow-enterprise-asset-tracker/
   groups:
@@ -775,8 +945,8 @@ sparrow:
   related:
   - stork
   - orca
-  - chickadee
-  - robin
+  - pelican
+  - pelican-ex
 stork:
   official: https://tektelic.com/products/sensors/stork-asset-tracker/
   groups:
@@ -831,8 +1001,8 @@ stork:
   related:
   - sparrow
   - orca
-  - chickadee
-  - robin
+  - pelican
+  - pelican-ex
 orca:
   official: https://tektelic.com/products/sensors/orca-industrial-gps-asset-tracker/
   groups:
@@ -885,8 +1055,118 @@ orca:
   related:
   - sparrow
   - stork
-  - chickadee
+  - pelican
+  - pelican-ex
+pelican:
+  official: https://tektelic.com/products/sensors/pelican-enterprise-outdoor-tracker/
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −40 °C … 70 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 65 x 45 x 41 mm (klipsin kanssa); 65 x 43 x 41 mm (ilman klipsiä)
+    - k: Paino
+      v: 120 g ilman klipsiä (63,5 g kotelo + 56,5 g paristo)
+    - k: Paristo
+      v: 1 x C-Cell LTC
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '17 vuotta (seurantalaite, 60 min / SF7)
+
+        12 vuotta (seurantalaite, 60 min / SF10)
+
+        4,5 vuotta (majakka, 24 h / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 15 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+    - k: Bluetooth LE
+      v: BLE 5.2, 0 dBm
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: BLE-protokollat
+      v: iBeacon, Eddystone UID, Eddystone TLM
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g; näytteenottotaajuus 1–400 Hz
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - sparrow
+  - stork
+  - orca
+  - pelican-ex
+pelican-ex:
+  official: https://tektelic.com/products/sensors/pelican-ex-enterprise-atex-outdoor-tracker/
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP67
+    - k: Käyttölämpötila
+      v: −20 °C … 50 °C
+    - k: Käyttökosteus
+      v: 10–100 % (ei tiivistyvä)
+    - k: Mitat
+      v: 68 x 42 x 33 mm (ilman kiinnitysosia)
+    - k: Paino
+      v: 107,8 g ilman klipsiä (51,3 g kotelo + 56,5 g paristo)
+    - k: Paristo
+      v: 1 x C-Cell LTC
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '10 vuotta (seurantalaite, 60 min / SF10)
+
+        3 vuotta (majakka, 24 h / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 15 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.2
+    - k: Bluetooth LE
+      v: BLE 5.0, 0 dBm
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: BLE-protokollat
+      v: iBeacon, Eddystone UID, Eddystone TLM
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g; näytteenottotaajuus 1–400 Hz
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Ex-hyväksyntä
+      v: ATEX Zone 1/21 (valmistajan tietolehti)
+    - k: ATEX-merkintä
+      v: 'II 2G Ex Ia IIC T4 Gb
+
+        II 2D Ex Ia IIIC T135 °C Db'
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED
+  related:
+  - seal
+  - seal-ex
   - robin
+  - chickadee
 chickadee:
   official: https://tektelic.com/products/sensors/chickadee-wearable-badge-tracker/
   groups:
@@ -944,7 +1224,7 @@ chickadee:
   - seal
   - seal-ex
   - robin
-  - sparrow
+  - finch
 robin:
   official: https://tektelic.com/products/sensors/robin-outdoor-panic-button/
   groups:
@@ -1000,7 +1280,63 @@ robin:
   - seal
   - seal-ex
   - chickadee
-  - sparrow
+  - finch
+finch:
+  official: https://tektelic.com/products/sensors/finch-safealert-indoor-sensor/
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP30
+    - k: Käyttölämpötila
+      v: −20 °C … 70 °C
+    - k: Käyttökosteus
+      v: 5–95 % (ei tiivistyvä)
+    - k: Mitat
+      v: 70 x 25 x 28 mm (ilman klipsiä)
+    - k: Paino
+      v: 28,3 g (korpus) + 17,5 g (patarei) = 45,8 g
+    - k: Paristo
+      v: 1 x AA LTC
+    - k: Pariston kesto (raportointiväli / SF)
+      v: '5 vuotta (seurantalaite, 60 min / SF7)
+
+        3 vuotta (seurantalaite, 60 min / SF10)
+
+        16 kuukautta (majakka, 24 h / SF10)'
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 15 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+    - k: Bluetooth LE
+      v: BLE 5.2, 0 dBm
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: BLE-protokollat
+      v: iBeacon, Eddystone UID, Eddystone TLM
+    - k: Kiihtyvyysanturi
+      v: Mittausalue ±2 / ±4 / ±8 / ±16 g; näytteenottotaajuus 1–400 Hz
+    - k: Oletusraportointi
+      v: Oletuksena 1 sijaintiraportti 60 min välein normaalitilassa ja 1 min välein hätätilassa
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 62368-1
+  related:
+  - seal
+  - seal-ex
+  - robin
+  - chickadee
 seal:
   official: https://tektelic.com/products/sensors/seal-wearable-gps-tracker/
   groups:
@@ -1058,7 +1394,7 @@ seal:
   - seal-ex
   - robin
   - chickadee
-  - sparrow
+  - finch
 seal-ex:
   official: https://tektelic.com/products/sensors/seal-ex-wearable-atex-safety-gps-tracker/
   groups:
@@ -1118,7 +1454,7 @@ seal-ex:
   - seal
   - robin
   - chickadee
-  - sparrow
+  - finch
 memo:
   official: https://tektelic.com/products/sensors/memo-multi-purpose-display-tablet/
   groups:
@@ -1226,3 +1562,54 @@ tempo:
   related:
   - breeze-v
   - memo
+ebeat:
+  official: https://tektelic.com/products/sensors/ebeat-arm-band-iot-device/
+  groups:
+  - title: Yleistiedot
+    rows:
+    - k: Kotelointiluokka (IP)
+      v: IP22
+    - k: Käyttölämpötila
+      v: 5 °C … 40 °C
+    - k: Käyttökosteus
+      v: 15–90 %
+    - k: Mitat
+      v: Laite 66,0 x 36,2 x 11,7 mm; ranneke 450,0 x 28,0 x 5,0 mm
+    - k: Paino
+      v: Laite 45 g (pariston kanssa); ranneke 10 g
+    - k: Paristo
+      v: 1 x Panasonic CR2477 (1000 mAh)
+    - k: Pariston kesto (raportointiväli / SF)
+      v: 90 päivää (5 min / SF10); 110 päivää (5 min / SF7)
+  - title: Radio ja liitännät
+    rows:
+    - k: Kanavasuunnitelmat
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa-lähetysteho (maks.)
+      v: 14 dBm
+    - k: LoRa-herkkyys
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-laiteluokka
+      v: Class A
+    - k: LoRaWAN-määrittely
+      v: 1.0.4
+  - title: Mittaukset ja toiminnot
+    rows:
+    - k: Pulssi
+      v: 30–240 bpm; ±3 bpm
+    - k: Hengitystaajuus
+      v: 4–36 bpm; ±2 bpm; 1 rpm
+    - k: SpO₂
+      v: 70–100 %; ±4 %
+    - k: Ihon lämpötila
+      v: 30 °C … 43 °C; ±0,3 °C
+    - k: Sykkeen vaihtelu
+      v: 0–255 ms
+  - title: Hyväksynnät ja vaatimustenmukaisuus
+    rows:
+    - k: Vaatimustenmukaisuus
+      v: FCC, ISED; RoHS
+    - k: Turvallisuus
+      v: IEC 60601-1 (pending)
+  related: []
+  note: 'FDA 510(k): vireillä (valmistajan tietolehden mukaan). Tuoteturvallisuus: IEC 60601-1 (pending).'

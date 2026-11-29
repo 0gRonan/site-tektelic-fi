@@ -39,33 +39,33 @@
   desc: Laitteiden, työkalujen ja kaluston sijainnin ja tilan seuranta sisällä ja ulkona katoamisten ja etsimiseen kuluvan ajan vähentämiseksi.
   img: omaisuuden-seuranta.jpg
   alt: Logistiikka-alue rekkoineen ja kontteineineen
-  products: [sparrow, stork, orca]
+  products: [sparrow, stork, orca, pelican]
   articles: [omaisuuden-seuranta-ble-ja-gnss]
 - id: tyoturvallisuus
   title: Työntekijöiden sijainti ja turvahälytykset
   desc: Yksin työskentelevien turvallisuus ja sijainnin seuranta hälytyspainikkeella ja ilmoituksilla teollisuusympäristössä.
   img: tyoturvallisuus.jpg
   alt: Työntekijä teollisuusympäristössä
-  products: [seal, seal-ex, robin, chickadee]
+  products: [seal, seal-ex, robin, chickadee, finch, pelican-ex]
   articles: []
 - id: maatalous
   title: Maaperän ja maatalouden seuranta
   desc: Maaperän kosteuden, lämpötilan ja ympäristöarvojen mittaus pelloilla kastelun ja sadon hallinnan tehostamiseksi.
   img: maatalous.jpg
   alt: Pelto
-  products: [kiwi]
+  products: [kiwi, clover]
   articles: []
 - id: bms-integraatio
   title: LoRaWAN-anturien integrointi rakennusautomaatioon (BMS)
   desc: Täydennä rakennusautomaatiojärjestelmää (BMS) TEKTELICin langattomien anturien tiedoilla ja valitse hankkeeseen sopiva integraatioarkkitehtuuri.
   img: bms-integraatio.jpg
   alt: Valvomo monitoreineen
-  products: [breeze, comfort]
+  products: [breeze, comfort, harmony]
   articles: []
 - id: yksityinen-lorawan
   title: Yksityinen LoRaWAN-verkko
   desc: Rakenna oma LoRaWAN-verkko KONA-yhdyskäytävillä, jotta antureille on turvallinen ja pitkän kantaman yhteys koko kohteessa.
   img: yksityinen-lorawan.jpg
   alt: Antennimasto
-  products: [kona-micro, kona-enterprise, kona-macro, kona-mega]
+  products: [kona-micro, kona-enterprise, kona-macro, kona-mega, kona-photon]
   articles: [lorawan-yhdyskaytavan-valinta]

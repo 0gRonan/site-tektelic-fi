@@ -1,0 +1,68 @@
+---
+layout: default
+permalink: /lisavarusteet/
+title: Lisävarusteet – antennit, PoE ja kaapelit
+description: TEKTELIC LoRaWAN-lisävarusteet Suomessa – EU868-antennit, PoE-laitteet, RF-kaapeli ja BLE-majakka. Hinta on saatavilla tarjouspyynnön perusteella (price on request).
+---
+<nav class="breadcrumb" aria-label="Murupolku">
+  <ol>
+    <li><a href="{{ '/' | relative_url }}">Etusivu</a></li>
+    <li><a href="{{ '/tuotteet/' | relative_url }}">Tuotteet</a></li>
+    <li aria-current="page">Lisävarusteet</li>
+  </ol>
+</nav>
+<h1>Lisävarusteet</h1>
+<p class="lead">EU868- ja alueelle sopivat TEKTELIC-antennit, PoE-laitteet, RF-kaapeli ja BLE-majakka. Tarkka malli ja asennus täsmennetään hankkeen alussa – tekniset tiedot ovat valmistajan tietolehdissä. Pohjois-Amerikan 900–930 MHz antenneja ei tarjota tällä sivulla.</p>
+
+{%- for g in site.data.accessories.groups %}
+<section class="block" id="{{ g.id }}">
+  <h2>{{ g.title[site.lang] }}</h2>
+  <table class="spec-table">
+    <thead>
+      <tr><th scope="col">SKU</th><th scope="col">Tuote</th></tr>
+    </thead>
+    <tbody>
+    {%- for it in g.items %}
+      <tr>
+        <th scope="row">{% if it.sku %}{{ it.sku }}{% else %}—{% endif %}</th>
+        <td>{{ it.name }}{% if it.note %}<br><span class="muted small">{{ it.note[site.lang] }}</span>{% endif %}</td>
+      </tr>
+    {%- endfor %}
+    </tbody>
+  </table>
+</section>
+{%- endfor %}
+
+<section class="block" id="hintatiedustelu">
+  <h2>Hintatiedustelu (price on request)</h2>
+  <p>Lisävarusteiden hinta on saatavilla tarjouspyynnön perusteella (price on request / quote). Emme julkaise yleistä hinnastoa emmekä pidä verkkokauppaa — laadimme tarjouksen hankkeesi mukaan.</p>
+  <p><a class="btn" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a></p>
+</section>
+
+<section class="cta cta-band">
+  <h2>Tarvitsetko lisävarusteen tai kokonaisen paketin yhdyskäytävineen ja antureineen?</h2>
+  <p>Kuvaile kohde ja tavoite – autamme valitsemaan sopivan kokoonpanon ja laadimme tarjouksen.</p>
+  <a class="btn btn-lg" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "url": {{ page.url | prepend: site.url | jsonify }},
+  "inLanguage": "fi"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Etusivu", "item": {{ site.url | append: '/' | jsonify }} },
+    { "@type": "ListItem", "position": 2, "name": "Tuotteet", "item": {{ '/tuotteet/' | prepend: site.url | jsonify }} },
+    { "@type": "ListItem", "position": 3, "name": "Lisävarusteet", "item": {{ '/lisavarusteet/' | prepend: site.url | jsonify }} }
+  ]
+}
+</script>
