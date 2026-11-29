@@ -1,3 +1,8 @@
+{%- if page.translations -%}
+  {%- for pair in page.translations -%}
+<link rel="alternate" hreflang="{{ pair[0] }}" href="{{ pair[1] }}">
+  {%- endfor -%}
+{%- else -%}
 {%- assign hl = site.data.hreflang -%}
 {%- assign other_path = nil -%}
 {%- if page.layout == 'product' and page.product -%}
@@ -10,4 +15,5 @@
 {%- if other_path -%}
 <link rel="alternate" hreflang="{{ hl.self_lang }}" href="{{ canonical }}">
 <link rel="alternate" hreflang="{{ hl.other_lang }}" href="{{ hl.counterpart_base | append: other_path }}">
+{%- endif -%}
 {%- endif -%}

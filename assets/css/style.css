@@ -166,3 +166,7 @@ body{font-variant-numeric:lining-nums}
 .card.product h3 a{text-decoration:none;color:inherit}
 .card.product h3 a:hover{color:var(--primary)}
 @media(max-width:760px){.product-hero{grid-template-columns:1fr;gap:20px}.spec-table th,.spec-table td{display:block;width:auto!important}.spec-table tbody th[scope=row]{border-bottom:none;padding-bottom:2px;background:none;color:var(--muted);font-size:13px}.spec-table td{padding-top:0}}
+
+.cta-top{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin:16px 0 8px}
+.cta-mail{font-size:14px}
+.image-credit{font-size:13px;color:var(--muted);margin:8px 0 16px}

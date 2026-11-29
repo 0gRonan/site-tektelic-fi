@@ -17,6 +17,13 @@ layout: default
   {%- unless hero contains '://' %}{% assign hero = hero | relative_url %}{% endunless %}
   <img class="hero" src="{{ hero }}" alt="{{ page.image_alt | default: page.title | escape }}" itemprop="image" width="1200" height="675">
   {%- endif %}
+  {%- if page.image_source %}
+  <p class="image-credit">{{ site.t.photo_credit | default: "Photo" }}: <a href="{{ page.image_source }}">TEKTELIC</a></p>
+  {%- endif %}
+  <p class="cta-top">
+    <a class="btn" href="{{ site.contact_url | relative_url }}">{{ site.t.cta_button }}</a>
+    <a class="cta-mail" href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+  </p>
   <div class="prose" itemprop="articleBody">
   {{ content }}
   </div>
@@ -24,5 +31,6 @@ layout: default
     <h2>{{ site.t.cta_title }}</h2>
     <p>{{ site.t.cta_text }}</p>
     <a class="btn" href="{{ site.contact_url | relative_url }}">{{ site.t.cta_button }}</a>
+    <p class="cta-mail"><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
   </aside>
 </article>
