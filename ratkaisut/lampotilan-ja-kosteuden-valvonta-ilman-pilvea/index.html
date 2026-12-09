@@ -1,0 +1,66 @@
+---
+layout: default
+permalink: /ratkaisut/lampotilan-ja-kosteuden-valvonta-ilman-pilvea/
+title: "Lämpötilan ja kosteuden valvonta ilman pilveä"
+description: "Lämpötilan ja kosteuden valvonta omalla palvelimella: TEKTELIC LoRaWAN-anturit, yksityinen verkko, hälytykset sähköpostilla ja tekstiviestillä."
+image: /assets/img/posts/temperature-monitoring-on-premise.webp
+image_alt: "TEKTELIC KONA Micro -yhdyskäytävä, TUNDRA- ja COMFORT-anturit"
+translations:
+  et: https://tektelic.ee/lahendused/temperatuuri-ja-niiskuse-seire-ilma-pilveta/
+  fi: https://tektelic.fi/ratkaisut/lampotilan-ja-kosteuden-valvonta-ilman-pilvea/
+---
+<nav class="chips" aria-label="breadcrumb"><a href="{{ '/ratkaisut/' | relative_url }}">← Ratkaisut</a></nav>
+<div class="hero-home">
+  <div>
+    <p class="eyebrow">Ratkaisu</p>
+    <h1>Lämpötilan ja kosteuden valvonta ilman pilveä</h1>
+    <p class="lead">Keskitetty lämpötilan ja kosteuden valvonta kylmähuoneisiin, jääkaappeihin, pakastimiin, varastoihin ja tuotantotiloihin — yksityisen LoRaWAN-verkon kautta ja omalle palvelimellenne asennetulla valvonta-alustalla. Ei pilvipalvelua eikä kuukausimaksua.</p>
+    <div class="actions">
+      <a class="btn btn-lg" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a>
+      <a class="btn-ghost" href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+    </div>
+  </div>
+  <div class="hero-img"><img src="{{ '/assets/img/posts/temperature-monitoring-on-premise.webp' | relative_url }}" alt="TEKTELIC KONA Micro -yhdyskäytävä, TUNDRA- ja COMFORT-anturit" width="1200" height="675"></div>
+</div>
+<section class="block prose"><h2>Haaste</h2><p>Elintarvike-, lääke- ja logistiikkayritysten on pystyttävä osoittamaan, että jokainen kylmähuone, jääkaappi ja varasto on pysynyt sallituissa rajoissa. Käsin tehtävät mittaukset ja paperiset kirjanpidot ovat hitaita ja aukkoisia, ja monet pilvipohjaiset valvontapalvelut tuovat kuukausimaksun ja vievät tuotantotiedot yrityksen ulkopuolelle. Jos IT-politiikka edellyttää, että tiedot pysyvät paikallisverkossa, tällainen ratkaisu ei käy.</p></section>
+<section class="block prose"><h2>Miten se toimii</h2><p>TEKTELIC COMFORT -anturit mittaavat viileitä ja tasalämpöisiä tiloja, teolliset TUNDRA-anturit (IP67) puolestaan kylmähuoneita, jääkaappeja, pakastimia ja kontteja. Oletuksena mitataan 30 minuutin välein (etäasetuksella jopa 5 minuutin välein), ja raja-arvon ylittyessä tieto lähetetään heti. TUNDRA tallentaa mittaukset paikalliseen muistiin ja lähettää ne uudelleen yhteyskatkon jälkeen. Ethernet- ja LTE-varayhteydellä varustetut KONA Micro -sisäyhdyskäytävät välittävät tiedot yksityisen LoRaWAN-verkon kautta LoRaWAN-verkkopalvelimelle ja MQTT-välittäjälle, jotka syöttävät ne omalla palvelimellanne virtuaalikoneessa Docker-sovelluksena toimivalle valvonta-alustalle. Käyttäjät avaavat näkymät selaimessa paikallisverkossa.</p></section>
+<section class="block"><h2>Arkkitehtuuri</h2>
+<div class="grid grid-3">
+  <div class="card"><h3>Anturit</h3><ul><li>TEKTELIC COMFORT — viileät ja tasalämpöiset tilat</li><li>TEKTELIC TUNDRA (IP67) — kylmähuoneet, jääkaapit, pakastimet, kontit</li></ul></div>
+  <div class="card"><h3>Yksityinen LoRaWAN-verkko</h3><ul><li>KONA Micro -sisäyhdyskäytävät Ethernet- ja LTE-varayhteydellä</li><li>LoRaWAN-verkkopalvelin (sisältyy)</li><li>MQTT-välittäjä</li></ul></div>
+  <div class="card"><h3>Alusta omalla palvelimellanne</h3><ul><li>Näkymät vyöhykkeittäin ja mittauspisteittäin</li><li>Raja-arvot ja hälytysviiveet pistekohtaisesti</li><li>Hälytysten eskalointi sähköpostilla ja tekstiviestillä usealla tasolla</li><li>Päivittäinen Excel-raportti sähköpostiin</li><li>Käyttäjätilit roolipohjaisin oikeuksin</li><li>Lokitiedot hälytyksistä, kuittauksista ja asetusmuutoksista</li><li>Rajaton tietohistoria</li></ul></div>
+</div></section>
+<section class="block"><h2>Toimitus alusta loppuun</h2><p>Vastaamme koko ketjusta: mittauspisteluettelosta käyttöön otettuun järjestelmään.</p><ol><li>Mittauspisteluettelo ja raja-arvot sovitaan kanssanne</li><li>TEKTELIC-anturit ja -yhdyskäytävät asennusvalmiina, asennusohjeen kanssa</li><li>Etäkäyttöönotto: yhdyskäytävät, verkkopalvelin, MQTT, alustan asennus, koventaminen ja varmuuskopiointiskripti</li><li>Jokaisen pisteen tarkistus, etäkoulutus ja käyttöönottoraportti</li><li>Valinnaisesti: paikallisen asentajan asennus paikan päällä, vuosittainen tuki ja ylläpito</li></ol></section>
+<section class="block two-col">
+  <div class="prose"><h2>Hyödyt</h2><ul><li>Tiedot pysyvät omalla palvelimellanne ja paikallisverkossa</li><li>Ei pilvipalvelua eikä kuukausimaksua — pysyvä lisenssi</li><li>Langattomat paristokäyttöiset anturit: ei kaapelointia jokaiseen pisteeseen</li><li>Vaihdettavat litiumparistot, monen vuoden käyttöikä ja varoitus heikosta paristosta</li><li>Pistekohtainen hälytysviive estää turhat hälytykset ovia avattaessa</li><li>Täysi jäljitettävyys auditointeja ja laaduntarkastuksia varten (esim. HACCP)</li></ul></div>
+  <aside class="card"><h2>Mitattavat suureet</h2><ul><li>Lämpötila jokaisessa tilassa, jääkaapissa, pakastimessa tai kontissa</li><li>Suhteellinen kosteus siellä, missä sillä on merkitystä</li><li>Raja-arvojen ylitykset ja hälytysten kuittaukset</li><li>Anturin pariston varaus ja radioyhteyden tila</li></ul></aside>
+</section>
+<section class="block"><h2>Käyttökohteet</h2>
+<div class="grid grid-4">
+  <div class="card"><h3>Kylmähuoneet ja pakastimet</h3><p>Jatkuva lämpötilan valvonta ja välitön hälytys raja-arvon ylittyessä.</p></div>
+  <div class="card"><h3>Tuotantotilat</h3><p>Lämpötila ja kosteus vyöhykkeittäin, roolipohjainen pääsy vuoro- ja tuotantoesimiehille.</p></div>
+  <div class="card"><h3>Varastot ja ulkokontit</h3><p>Tarvike- ja logistiikkavarastot valvotaan samassa verkossa.</p></div>
+  <div class="card"><h3>Jääkaapit</h3><p>Kaikki pisteet yhdessä näkymässä ja päivittäinen raportti laatutiimille.</p></div>
+</div></section>
+<section class="block two-col">
+  <div class="prose"><h2>Liitännät ja raportit</h2><ul><li>LoRaWAN-verkkopalvelin ja MQTT-välittäjä sisältyvät</li><li>Sähköpostihälytykset oman SMTP-välityspalvelimenne kautta</li><li>Tekstiviestihälytykset yrityksenne nimissä olevan SMS API -tilin kautta</li><li>Päivittäinen Excel-raportti sähköpostiin</li><li>Integraatio ERP-, SCADA-, BMS- tai laatujärjestelmiin voidaan toteuttaa erillisenä projektina</li></ul></div>
+  <aside class="card"><h2>Kenelle</h2><ul><li>Elintarvike- ja meijeriteollisuus</li><li>Kylmävarastointi ja logistiikka</li><li>Apteekit ja laboratoriot</li><li>Vähittäiskauppa ja ravintolat</li><li>Teollisuusyritykset, joilla on tiukka IT-politiikka</li></ul></aside>
+</section>
+<section class="block"><h2>Liittyvät tuotteet</h2>
+<p class="tags"><a href="{{ '/tuotteet/comfort/' | relative_url }}">COMFORT</a>, <a href="{{ '/tuotteet/tundra/' | relative_url }}">TUNDRA</a>, <a href="{{ '/tuotteet/kona-micro/' | relative_url }}">KONA Micro</a></p>
+<p class="tags"><strong>Liittyvä artikkeli:</strong> <a href="{{ '/blogi/lampotilan-valvonta-ilman-pilvea/' | relative_url }}">Lämpötilan valvonta ilman pilveä: järjestelmä omalla palvelimella</a></p>
+</section>
+<section class="block prose"><h2>Usein kysytyt kysymykset</h2>
+<details><summary><strong>Tarvitaanko pilvipalvelua?</strong></summary><p>Ei. Verkkopalvelin, MQTT-välittäjä ja valvonta-alusta toimivat omalla palvelimellanne. Tiedot pysyvät verkossanne eikä kuukausimaksua ole.</p></details>
+<details><summary><strong>Millainen palvelin tarvitaan?</strong></summary><p>Virtuaalikone, jossa on 2 vCPU:ta, 4 Gt muistia ja 50 Gt levytilaa sekä Ubuntu 22.04 LTS tai uudempi, ja ylläpitäjän oikeudet käyttöönoton ajaksi.</p></details>
+<details><summary><strong>Kuka asentaa anturit?</strong></summary><p>Laitteet toimitetaan asennusvalmiina asennusohjeen kanssa. Oma henkilöstönne asentaa ne, minkä jälkeen otamme verkon ja alustan käyttöön etänä ja tarkistamme jokaisen pisteen. Pyynnöstä asennus voidaan tilata paikalliselta asentajalta.</p></details>
+<details><summary><strong>Mitä tapahtuu, jos radioyhteys katkeaa?</strong></summary><p>TUNDRA-anturit tallentavat mittaukset paikalliseen muistiin ja lähettävät ne uudelleen, kun yhteys palaa, joten historiaan ei jää aukkoja. Yhdyskäytävissä on LTE-varayhteys.</p></details>
+<details><summary><strong>Voiko erittäin kylmiä pakastimia valvoa?</strong></summary><p>Kyllä, lähettimellä, jossa on tarvittavalle alueelle mitoitettu ulkoinen anturi. Malli varmistetaan valmistajan kanssa projektikohtaisesti.</p></details>
+<details><summary><strong>Ovatko anturit sertifioituja?</strong></summary><p>Anturit toimitetaan valmistajan kalibrointitietojen ja EU-vaatimustenmukaisuusvakuutusten kanssa. Virallisen metrologisen tarkastuksen tekee akkreditoitu laboratorio; autamme tarvittaessa yhteydenotossa.</p></details>
+</section>
+<section class="cta cta-band">
+  <h2>Haluatteko lämpötilan valvonnan ilman pilveä?</h2>
+  <p>Lähettäkää meille mittauspisteluettelonne – suunnittelemme ratkaisun ja teemme tarjouksen kohteeseenne.</p>
+  <a class="btn btn-lg" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a>
+  <a class="btn-ghost" href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+</section>

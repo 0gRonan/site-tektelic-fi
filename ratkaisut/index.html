@@ -16,6 +16,7 @@ description: TEKTELIC LoRaWAN -anturit ja -yhdyskäytävät sisäilman, vuotojen
     <h2>{{ s.title }}</h2>
     <p>{{ s.desc }}</p>
     {%- if s.more %}<p>{{ s.more }}</p>{% endif %}
+    {%- if s.url %}<p><a href="{{ s.url | relative_url }}"><strong>Lue lisää →</strong></a></p>{% endif %}
     {%- if s.products.size > 0 %}
     <p class="tags"><strong>Liittyvät tuotteet:</strong>
     {%- for slug in s.products %}{% for cat in site.data.products %}{% for it in cat.items %}{% if it.slug == slug %} <a href="{{ '/tuotteet/' | append: slug | append: '/' | relative_url }}">{{ it.name }}</a>{% endif %}{% endfor %}{% endfor %}{% unless forloop.last %},{% endunless %}{% endfor %}</p>

@@ -4,7 +4,7 @@ permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  {%- assign static_pages = "/,/tuotteet/,/ratkaisut/,/blogi/,/meista/,/yhteystiedot/,/jalleenmyyja/,/tietosuoja/,/lisavarusteet/" | split: "," %}
+  {%- assign static_pages = "/,/tuotteet/,/ratkaisut/,/ratkaisut/lampotilan-ja-kosteuden-valvonta-ilman-pilvea/,/blogi/,/meista/,/yhteystiedot/,/jalleenmyyja/,/tietosuoja/,/lisavarusteet/" | split: "," %}
   {%- for p in static_pages %}
   <url>
     <loc>{{ p | prepend: site.url }}</loc>
