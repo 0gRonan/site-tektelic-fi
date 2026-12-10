@@ -1,8 +1,8 @@
 ---
 layout: default
 permalink: /ratkaisut/lampotilan-ja-kosteuden-valvonta-ilman-pilvea/
-title: "Lämpötilan ja kosteuden valvonta ilman pilveä"
-description: "Lämpötilan ja kosteuden valvonta omalla palvelimella: TEKTELIC LoRaWAN-anturit, yksityinen verkko, hälytykset sähköpostilla ja tekstiviestillä."
+title: "Lämpötilaseuranta ja lämpötilavalvonta ilman pilveä"
+description: "Lämpötilaseuranta ja lämpötilavalvonta omalla palvelimella: TEKTELIC LoRaWAN-anturit, yksityinen verkko, hälytykset sähköpostilla ja tekstiviestillä."
 image: /assets/img/posts/temperature-monitoring-on-premise.webp
 image_alt: "TEKTELIC KONA Micro -yhdyskäytävä, TUNDRA- ja COMFORT-anturit"
 translations:
@@ -13,8 +13,8 @@ translations:
 <div class="hero-home">
   <div>
     <p class="eyebrow">Ratkaisu</p>
-    <h1>Lämpötilan ja kosteuden valvonta ilman pilveä</h1>
-    <p class="lead">Keskitetty lämpötilan ja kosteuden valvonta kylmähuoneisiin, jääkaappeihin, pakastimiin, varastoihin ja tuotantotiloihin — yksityisen LoRaWAN-verkon kautta ja omalle palvelimellenne asennetulla valvonta-alustalla. Ei pilvipalvelua eikä kuukausimaksua.</p>
+    <h1>Lämpötilaseuranta ja lämpötilavalvonta ilman pilveä</h1>
+    <p class="lead">Keskitetty lämpötilaseuranta, lämpötilavalvonta ja kosteuden mittaus kylmähuoneisiin, jääkaappeihin, pakastimiin, varastoihin ja tuotantotiloihin — yksityisen LoRaWAN-verkon kautta ja omalle palvelimellenne asennetulla valvonta-alustalla. Ei pilvipalvelua eikä kuukausimaksua.</p>
     <div class="actions">
       <a class="btn btn-lg" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a>
       <a class="btn-ghost" href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
@@ -23,6 +23,7 @@ translations:
   <div class="hero-img"><img src="{{ '/assets/img/posts/temperature-monitoring-on-premise.webp' | relative_url }}" alt="TEKTELIC KONA Micro -yhdyskäytävä, TUNDRA- ja COMFORT-anturit" width="1200" height="675"></div>
 </div>
 <section class="block prose"><h2>Haaste</h2><p>Elintarvike-, lääke- ja logistiikkayritysten on pystyttävä osoittamaan, että jokainen kylmähuone, jääkaappi ja varasto on pysynyt sallituissa rajoissa. Käsin tehtävät mittaukset ja paperiset kirjanpidot ovat hitaita ja aukkoisia, ja monet pilvipohjaiset valvontapalvelut tuovat kuukausimaksun ja vievät tuotantotiedot yrityksen ulkopuolelle. Jos IT-politiikka edellyttää, että tiedot pysyvät paikallisverkossa, tällainen ratkaisu ei käy.</p></section>
+<section class="block prose"><h2>Lämpötilaseuranta ja lämpötilavalvonta – mitä eroa?</h2><p><strong>Lämpötilaseuranta</strong> tarkoittaa jatkuvaa mittausta ja mittaushistorian tallentamista jokaisesta pisteestä. <strong>Lämpötilavalvonta</strong> lisää siihen pistekohtaiset raja-arvot, hälytykset, eskaloinnin ja kuittaukset, jotta poikkeamaan reagoidaan ajoissa. Tämä ratkaisu tekee molemmat samalla alustalla omalla palvelimellanne: mittaukset tallentuvat rajattomaan historiaan, ja raja-arvon ylitys lähetetään heti sähköpostilla ja tekstiviestillä.</p></section>
 <section class="block prose"><h2>Miten se toimii</h2><p>TEKTELIC COMFORT -anturit mittaavat viileitä ja tasalämpöisiä tiloja, teolliset TUNDRA-anturit (IP67) puolestaan kylmähuoneita, jääkaappeja, pakastimia ja kontteja. Oletuksena mitataan 30 minuutin välein (etäasetuksella jopa 5 minuutin välein), ja raja-arvon ylittyessä tieto lähetetään heti. TUNDRA tallentaa mittaukset paikalliseen muistiin ja lähettää ne uudelleen yhteyskatkon jälkeen. Ethernet- ja LTE-varayhteydellä varustetut KONA Micro -sisäyhdyskäytävät välittävät tiedot yksityisen LoRaWAN-verkon kautta LoRaWAN-verkkopalvelimelle ja MQTT-välittäjälle, jotka syöttävät ne omalla palvelimellanne virtuaalikoneessa Docker-sovelluksena toimivalle valvonta-alustalle. Käyttäjät avaavat näkymät selaimessa paikallisverkossa.</p></section>
 <section class="block"><h2>Arkkitehtuuri</h2>
 <div class="grid grid-3">
@@ -48,9 +49,10 @@ translations:
 </section>
 <section class="block"><h2>Liittyvät tuotteet</h2>
 <p class="tags"><a href="{{ '/tuotteet/comfort/' | relative_url }}">COMFORT</a>, <a href="{{ '/tuotteet/tundra/' | relative_url }}">TUNDRA</a>, <a href="{{ '/tuotteet/kona-micro/' | relative_url }}">KONA Micro</a></p>
-<p class="tags"><strong>Liittyvä artikkeli:</strong> <a href="{{ '/blogi/lampotilan-valvonta-ilman-pilvea/' | relative_url }}">Lämpötilan valvonta ilman pilveä: järjestelmä omalla palvelimella</a></p>
+<p class="tags"><strong>Liittyvät artikkelit:</strong> <a href="{{ '/blogi/lampotilan-valvonta-ilman-pilvea/' | relative_url }}">Lämpötilaseuranta ilman pilveä: lämpötilavalvonta omalla palvelimella</a>, <a href="{{ '/blogi/lampotilan-ja-kylmaketjun-seuranta/' | relative_url }}">Lämpötilan ja kylmäketjun seuranta</a></p>
 </section>
 <section class="block prose"><h2>Usein kysytyt kysymykset</h2>
+<details open><summary><strong>Mitä eroa on lämpötilaseurannalla ja lämpötilavalvonnalla?</strong></summary><p>Lämpötilaseuranta mittaa ja tallentaa lämpötilan jatkuvasti. Lämpötilavalvonta lisää raja-arvot, hälytykset ja kuittaukset. Tämä ratkaisu tekee molemmat omalla palvelimellanne ilman pilvipalvelua.</p></details>
 <details><summary><strong>Tarvitaanko pilvipalvelua?</strong></summary><p>Ei. Verkkopalvelin, MQTT-välittäjä ja valvonta-alusta toimivat omalla palvelimellanne. Tiedot pysyvät verkossanne eikä kuukausimaksua ole.</p></details>
 <details><summary><strong>Millainen palvelin tarvitaan?</strong></summary><p>Virtuaalikone, jossa on 2 vCPU:ta, 4 Gt muistia ja 50 Gt levytilaa sekä Ubuntu 22.04 LTS tai uudempi, ja ylläpitäjän oikeudet käyttöönoton ajaksi.</p></details>
 <details><summary><strong>Kuka asentaa anturit?</strong></summary><p>Laitteet toimitetaan asennusvalmiina asennusohjeen kanssa. Oma henkilöstönne asentaa ne, minkä jälkeen otamme verkon ja alustan käyttöön etänä ja tarkistamme jokaisen pisteen. Pyynnöstä asennus voidaan tilata paikalliselta asentajalta.</p></details>
@@ -58,6 +60,7 @@ translations:
 <details><summary><strong>Voiko erittäin kylmiä pakastimia valvoa?</strong></summary><p>Kyllä, lähettimellä, jossa on tarvittavalle alueelle mitoitettu ulkoinen anturi. Malli varmistetaan valmistajan kanssa projektikohtaisesti.</p></details>
 <details><summary><strong>Ovatko anturit sertifioituja?</strong></summary><p>Anturit toimitetaan valmistajan kalibrointitietojen ja EU-vaatimustenmukaisuusvakuutusten kanssa. Virallisen metrologisen tarkastuksen tekee akkreditoitu laboratorio; autamme tarvittaessa yhteydenotossa.</p></details>
 </section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Mitä eroa on lämpötilaseurannalla ja lämpötilavalvonnalla?", "acceptedAnswer": {"@type": "Answer", "text": "Lämpötilaseuranta mittaa ja tallentaa lämpötilan jatkuvasti. Lämpötilavalvonta lisää raja-arvot, hälytykset ja kuittaukset. Tämä ratkaisu tekee molemmat omalla palvelimellanne ilman pilvipalvelua."}}, {"@type": "Question", "name": "Tarvitaanko pilvipalvelua?", "acceptedAnswer": {"@type": "Answer", "text": "Ei. Verkkopalvelin, MQTT-välittäjä ja valvonta-alusta toimivat omalla palvelimellanne. Tiedot pysyvät verkossanne eikä kuukausimaksua ole."}}, {"@type": "Question", "name": "Millainen palvelin tarvitaan?", "acceptedAnswer": {"@type": "Answer", "text": "Virtuaalikone, jossa on 2 vCPU:ta, 4 Gt muistia ja 50 Gt levytilaa sekä Ubuntu 22.04 LTS tai uudempi, ja ylläpitäjän oikeudet käyttöönoton ajaksi."}}, {"@type": "Question", "name": "Kuka asentaa anturit?", "acceptedAnswer": {"@type": "Answer", "text": "Laitteet toimitetaan asennusvalmiina asennusohjeen kanssa. Oma henkilöstönne asentaa ne, minkä jälkeen otamme verkon ja alustan käyttöön etänä ja tarkistamme jokaisen pisteen. Pyynnöstä asennus voidaan tilata paikalliselta asentajalta."}}, {"@type": "Question", "name": "Mitä tapahtuu, jos radioyhteys katkeaa?", "acceptedAnswer": {"@type": "Answer", "text": "TUNDRA-anturit tallentavat mittaukset paikalliseen muistiin ja lähettävät ne uudelleen, kun yhteys palaa, joten historiaan ei jää aukkoja. Yhdyskäytävissä on LTE-varayhteys."}}, {"@type": "Question", "name": "Voiko erittäin kylmiä pakastimia valvoa?", "acceptedAnswer": {"@type": "Answer", "text": "Kyllä, lähettimellä, jossa on tarvittavalle alueelle mitoitettu ulkoinen anturi. Malli varmistetaan valmistajan kanssa projektikohtaisesti."}}, {"@type": "Question", "name": "Ovatko anturit sertifioituja?", "acceptedAnswer": {"@type": "Answer", "text": "Anturit toimitetaan valmistajan kalibrointitietojen ja EU-vaatimustenmukaisuusvakuutusten kanssa. Virallisen metrologisen tarkastuksen tekee akkreditoitu laboratorio; autamme tarvittaessa yhteydenotossa."}}]}</script>
 <section class="cta cta-band">
   <h2>Haluatteko lämpötilan valvonnan ilman pilveä?</h2>
   <p>Lähettäkää meille mittauspisteluettelonne – suunnittelemme ratkaisun ja teemme tarjouksen kohteeseenne.</p>

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Lämpötilan valvonta ilman pilveä: järjestelmä omalla palvelimella"
-description: "Miksi yritykset pitävät LoRaWAN-lämpötila- ja kosteusvalvonnan omalla palvelimellaan: arkkitehtuuri, hälytykset ja käyttöönotto."
+title: "Lämpötilaseuranta ilman pilveä: lämpötilavalvonta omalla palvelimella"
+description: "Lämpötilaseuranta ja lämpötilavalvonta omalla palvelimella ilman pilvipalvelua: LoRaWAN-anturit, yksityinen verkko, hälytykset ja käyttöönotto."
 date: 2026-12-09 10:00:00 +0200
 slug: lampotilan-valvonta-ilman-pilvea
 lang: fi
@@ -14,7 +14,11 @@ translations:
   et: https://tektelic.ee/blogi/temperatuuri-seire-ilma-pilveta/
   fi: https://tektelic.fi/blogi/lampotilan-valvonta-ilman-pilvea/
 ---
-Elintarvike-, lääke- ja logistiikkayrityksille lämpötilan valvonta ei ole vapaaehtoista. Jokaisen kylmähuoneen, jääkaapin ja pakastimen on pysyttävä sallituissa rajoissa, ja kirjausten on oltava valmiina seuraavaa auditointia varten. Useimmat langattomat valvontaratkaisut ovat nykyään kuukausimaksullisia pilvipalveluita. Jos IT-osasto haluaa tuotantotietojen pysyvän paikallisverkossa, on olemassa toinen vaihtoehto: yksityinen LoRaWAN-verkko ja yrityksen omalle palvelimelle asennettu valvonta-alusta.
+Elintarvike-, lääke- ja logistiikkayrityksille lämpötilaseuranta ja lämpötilavalvonta eivät ole vapaaehtoisia. Jokaisen kylmähuoneen, jääkaapin ja pakastimen on pysyttävä sallituissa rajoissa, ja kirjausten on oltava valmiina seuraavaa auditointia varten. Useimmat langattomat valvontaratkaisut ovat nykyään kuukausimaksullisia pilvipalveluita. Jos IT-osasto haluaa tuotantotietojen pysyvän paikallisverkossa, on olemassa toinen vaihtoehto: yksityinen LoRaWAN-verkko ja yrityksen omalle palvelimelle asennettu valvonta-alusta.
+
+## Lämpötilaseuranta ja lämpötilavalvonta – mitä eroa?
+
+**Lämpötilaseuranta** on jatkuvaa mittaamista ja mittaushistorian tallentamista jokaisesta pisteestä. **Lämpötilavalvonta** lisää siihen pistekohtaiset raja-arvot, hälytykset, eskaloinnin ja kuittaukset. Alla kuvattu järjestelmä tekee molemmat samalla alustalla omalla palvelimellanne.
 
 ## Miksi valvonta kannattaa pitää omalla palvelimella
 
@@ -56,6 +60,6 @@ Pakastimet, jotka toimivat selvästi tavallista pakastinlämpötilaa kylmempän�
 
 ## Yksi toimittaja alusta loppuun
 
-Pisteluettelosta toimivaan järjestelmään — anturit, yhdyskäytävät, verkko, alusta ja koulutus yhdeltä tiimiltä. Katso koko [ratkaisusivu](https://tektelic.fi/ratkaisut/lampotilan-ja-kosteuden-valvonta-ilman-pilvea/) tai pyydä tarjous omaan kohteeseenne.
+Pisteluettelosta toimivaan järjestelmään — anturit, yhdyskäytävät, verkko, alusta ja koulutus yhdeltä tiimiltä. Katso koko ratkaisusivu [Lämpötilaseuranta ja lämpötilavalvonta ilman pilveä](https://tektelic.fi/ratkaisut/lampotilan-ja-kosteuden-valvonta-ilman-pilvea/) tai pyydä tarjous omaan kohteeseenne. Kylmäketjun anturivalinnasta kerrotaan lisää artikkelissa [Lämpötilan ja kylmäketjun seuranta](https://tektelic.fi/blogi/lampotilan-ja-kylmaketjun-seuranta/).
 
 TEKTELIC-tuotteita myy Suomessa E2Technologies OÜ.

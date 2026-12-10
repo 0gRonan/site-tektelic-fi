@@ -36,3 +36,5 @@ Matalien lämpötilojen tarkkaan mittaamiseen tarvitaan sopiva ulkoinen anturi s
 
 - Tuote: [TUNDRA](/tuotteet/tundra/) – LoRaWAN-lämpötila- ja kosteusanturi kylmätiloihin, jääkaappeihin ja pakastimiin; valinnainen ulkoinen anturi.
 - Ratkaisu: [Kylmäketjun seuranta](/ratkaisut/#kylmaketju) – jatkuva lämpötilan seuranta jääkaapeissa, pakastimissa ja kylmäketjussa automaattisella dokumentoinnilla ja hälytyksillä.
+- Ratkaisu: [Lämpötilaseuranta ja lämpötilavalvonta ilman pilveä](/ratkaisut/lampotilan-ja-kosteuden-valvonta-ilman-pilvea/) – lämpötilan ja kosteuden valvonta yksityisellä LoRaWAN-verkolla ja omalla palvelimella.
+- Artikkeli: [Lämpötilaseuranta ilman pilveä: lämpötilavalvonta omalla palvelimella](/blogi/lampotilan-valvonta-ilman-pilvea/)

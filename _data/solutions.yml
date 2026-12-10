@@ -35,8 +35,8 @@
   products: [tundra]
   articles: [lampotilan-ja-kylmaketjun-seuranta]
 - id: lampotilan-valvonta-ilman-pilvea
-  title: Lämpötilan ja kosteuden valvonta ilman pilveä
-  desc: Keskitetty lämpötilan ja kosteuden valvonta yksityisen LoRaWAN-verkon ja omalle palvelimellenne asennetun valvonta-alustan avulla. Ei pilvipalvelua eikä kuukausimaksua.
+  title: Lämpötilaseuranta ja -valvonta ilman pilveä
+  desc: Keskitetty lämpötilaseuranta, lämpötilavalvonta ja kosteuden mittaus yksityisen LoRaWAN-verkon ja omalle palvelimellenne asennetun valvonta-alustan avulla. Ei pilvipalvelua eikä kuukausimaksua.
   img: lampotilan-valvonta-ilman-pilvea.jpg
   alt: TEKTELIC KONA Micro -yhdyskäytävä, TUNDRA- ja COMFORT-anturit
   more: "Näkymät vyöhykkeittäin ja pisteittäin, raja-arvot ja hälytysviiveet, hälytysten eskalointi sähköpostilla ja tekstiviestillä, päivittäinen Excel-raportti, roolipohjaiset käyttäjät, lokitiedot ja rajaton tietohistoria. Laitteet toimitetaan asennusvalmiina, käyttöönotto tehdään etänä."
