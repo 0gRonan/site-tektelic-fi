@@ -1,0 +1,48 @@
+# LoRaWAN-anturit ja -yhdyskäytävät Suomessa | TEKTELIC Suomi
+
+> TEKTELICin teollisuusluokan LoRaWAN-anturit ja -yhdyskäytävät rakennusten, tilojen ja ympäristön langattomaan seurantaan Suomessa.
+
+Language: Suomi (fi). Site: https://tektelic.fi/
+
+## English summary
+
+TEKTELIC Suomi — Finnish site presenting TEKTELIC industrial-grade LoRaWAN sensors and gateways for wireless monitoring of buildings, spaces and the environment in Finland.
+
+## Contact
+
+- Email: info@0gbaltics.com
+
+## Key pages
+
+- [LoRaWAN-anturit ja -yhdyskäytävät Suomessa | TEKTELIC Suomi](https://tektelic.fi/): TEKTELICin teollisuusluokan LoRaWAN-anturit ja -yhdyskäytävät rakennusten, tilojen ja ympäristön langattomaan seurantaan Suomessa.
+- [Tuotteet – LoRaWAN-yhdyskäytävät ja -anturit | TEKTELIC](https://tektelic.fi/tuotteet/): TEKTELIC KONA LoRaWAN-yhdyskäytävät, ympäristöanturit, seurantalaitteet, E-Ink-näytöt, puettavat seurantolaitteet ja lisävarusteet – tuotevalikoima Suomen hankkeisiin.
+- [Ratkaisut – LoRaWAN-seuranta rakennuksiin | TEKTELIC](https://tektelic.fi/ratkaisut/): TEKTELIC LoRaWAN -anturit ja -yhdyskäytävät sisäilman, vuotojen, kylmäketjun, omaisuuden ja henkilöstön seurantaan sekä BMS-integraatioon Suomessa.
+- [Lämpötilaseuranta ja lämpötilavalvonta ilman pilveä | TEKTELIC](https://tektelic.fi/ratkaisut/lampotilan-ja-kosteuden-valvonta-ilman-pilvea/): Lämpötilaseuranta ja lämpötilavalvonta omalla palvelimella: TEKTELIC LoRaWAN-anturit, yksityinen verkko, hälytykset sähköpostilla ja tekstiviestillä.
+- [Blogi – LoRaWAN ja IoT-seuranta Suomessa | TEKTELIC](https://tektelic.fi/blogi/): Artikkeleita LoRaWANista, IoT-antureista ja langattomasta seurannasta Suomessa – oppaita, vertailuja ja vinkkejä TEKTELIC-laitteiden valintaan.
+- [Meistä – E2Technologies OÜ | TEKTELIC](https://tektelic.fi/meista/): E2Technologies OÜ ylläpitää tektelic.fi-sivustoa ja tarjoaa TEKTELIC LoRaWAN -yhdyskäytäviä ja -antureita Suomessa. Konsultointi, integrointi ja tuki.
+- [Yhteystiedot – pyydä tarjous | TEKTELIC](https://tektelic.fi/yhteystiedot/): Kerro hankkeestasi – autamme valitsemaan sopivat TEKTELIC LoRaWAN -yhdyskäytävät ja -anturit ja laadimme tarjouksen. Sähköposti info@0gbaltics.com.
+- [TEKTELIC-jälleenmyyjä Suomessa | TEKTELIC](https://tektelic.fi/jalleenmyyja/): Where to buy TEKTELIC in Finland — E2Technologies OÜ. KONA LoRaWAN-yhdyskäytävät ja -anturit, hintatiedustelu (price on request / quote).
+- [Tietosuojaseloste | TEKTELIC](https://tektelic.fi/tietosuoja/): Miten E2Technologies OÜ käsittelee henkilötietoja tektelic.fi-sivustolla, myös yhteydenottolomakkeen kautta lähetettyjen kyselyjen osalta.
+- [Lisävarusteet – antennit, PoE ja kaapelit | TEKTELIC](https://tektelic.fi/lisavarusteet/): TEKTELIC LoRaWAN-lisävarusteet Suomessa – EU868-antennit, PoE-laitteet, RF-kaapeli ja BLE-majakka. Hinta on saatavilla tarjouspyynnön perusteella (price on request).
+- [TEKTELIC KONA Micro Gen 2 – LoRaWAN-yhdyskäytävä | TEKTELIC](https://tektelic.fi/tuotteet/kona-micro/): LoRaWAN-yhdyskäytävä sisätiloihin: Ethernet, kahden SIM-kortin mobiiliyhteys ja varavirta-akku.
+- [TEKTELIC KONA Enterprise – LoRaWAN-yhdyskäytävä | TEKTELIC](https://tektelic.fi/tuotteet/kona-enterprise/): Ulkokäyttöön tarkoitettu LoRaWAN-yhdyskäytävä Ethernet- ja mobiilidatayhteydellä, sisäänrakennetuilla antenneilla ja PoE-virransyötöllä.
+- [TEKTELIC KONA Macro – LoRaWAN-yhdyskäytävä | TEKTELIC](https://tektelic.fi/tuotteet/kona-macro/): IP67-koteloitu LoRaWAN-yhdyskäytävä Ethernet- ja mobiiliyhteydellä laajoihin anturiverkkoihin.
+- [TEKTELIC KONA Macro Ex – LoRaWAN-yhdyskäytävä | TEKTELIC](https://tektelic.fi/tuotteet/kona-macro-ex/): Teollisuuskäyttöön suunniteltu LoRaWAN-yhdyskäytävä, jonka valmistaja ilmoittaa ATEX Zone 1 -suojauksen.
+- [TEKTELIC KONA Mega – LoRaWAN-yhdyskäytävä | TEKTELIC](https://tektelic.fi/tuotteet/kona-mega/): EU868-yhdyskäytävä usean antennin vastaanotolla ja IP67-kotelolla tiheisiin LoRaWAN-anturiverkkoihin.
+- [TEKTELIC KONA Mega Ex – LoRaWAN-yhdyskäytävä | TEKTELIC](https://tektelic.fi/tuotteet/kona-mega-ex/): EU868-yhdyskäytävä IP67-kotelolla ja valmistajan ilmoittamalla ATEX/IECEx Zone 2 ja 22 -suojauksella.
+- [TEKTELIC KONA Photon Gen 2 – LoRaWAN-yhdyskäytävä | TEKTELIC](https://tektelic.fi/tuotteet/kona-photon/): Aurinkovoimainen LoRaWAN-yhdyskäytävä ulkokäyttöön: sisäinen akku, matkaviestinyhteys ja GPS autonomisiin etäasennuksiin.
+- [TEKTELIC LoRaWAN BREEZE | TEKTELIC](https://tektelic.fi/tuotteet/breeze/): Sisätilojen CO₂-anturi lämpötilan, kosteuden, valaistuksen ja ilmanpaineen seurantaan.
+- [TEKTELIC LoRaWAN BREEZE-V | TEKTELIC](https://tektelic.fi/tuotteet/breeze-v/): Sisätilojen CO₂- ja ympäristöanturi, jossa on PIR-läsnäolon tunnistus.
+- [TEKTELIC LoRaWAN COMFORT v2 | TEKTELIC](https://tektelic.fi/tuotteet/comfort/): Ympäristöanturi lämpötilan, kosteuden, valaistuksen ja vuotojen seurantaan.
+- [TEKTELIC LoRaWAN TUNDRA | TEKTELIC](https://tektelic.fi/tuotteet/tundra/): LoRaWAN-lämpötila- ja kosteusanturi kylmätiloihin, jääkaappeihin ja pakastimiin; valinnainen ulkoinen anturi.
+- [TEKTELIC LoRaWAN VIVID v2 | TEKTELIC](https://tektelic.fi/tuotteet/vivid-v2/): LoRaWAN-anturi, joka tunnistaa työpisteiden läsnäolon lämpökuvauksella ja mittaa lämpötilaa, kosteutta ja valoa.
+- [TEKTELIC LoRaWAN VIVID v3 | TEKTELIC](https://tektelic.fi/tuotteet/vivid-v3/): LoRaWAN-anturi tilojen läsnäolon ja liikkeen tunnistukseen PIR-tekniikalla sekä lämpötilan, kosteuden ja valon mittaukseen.
+- [TEKTELIC LoRaWAN KIWI | TEKTELIC](https://tektelic.fi/tuotteet/kiwi/): LoRaWAN-anturi maaperän kosteusjännitteen, maaperän lämpötilan ja ympäristön olosuhteiden seurantaan.
+- [TEKTELIC LoRaWAN CLOVER | TEKTELIC](https://tektelic.fi/tuotteet/clover/): LoRaWAN-anturi maaperän kosteuden, maaperän lämpötilan sekä ympäristön lämpötilan, kosteuden ja valaistuksen seurantaan.
+- [TEKTELIC LoRaWAN HARMONY | TEKTELIC](https://tektelic.fi/tuotteet/harmony/): LoRaWAN-termostaatti, joka mittaa CO₂:ta, lämpötilaa, kosteutta ja valaistusta sekä ohjaa lämmitystä ja ilmanvaihtoa.
+- [TEKTELIC LoRaWAN SPARROW | TEKTELIC](https://tektelic.fi/tuotteet/sparrow/): Yhdistää LoRaWANin ja BLE:n omaisuuden sijainnin seurantaan sisätiloissa; toimii seurantalaitteena tai majakkana.
+- [TEKTELIC LoRaWAN STORK | TEKTELIC](https://tektelic.fi/tuotteet/stork/): LoRaWAN-seurantalaite omaisuudelle: GNSS-, BLE- ja Wi-Fi-skannaus sisällä ja ulkona.
+- [TEKTELIC LoRaWAN ORCA | TEKTELIC](https://tektelic.fi/tuotteet/orca/): LoRaWAN-GPS-seurantalaite konttien, kuljetusten ja teollisuuslaitteiden sijainnin seurantaan.
+- [TEKTELIC LoRaWAN PELICAN | TEKTELIC](https://tektelic.fi/tuotteet/pelican/): Kestävä LoRaWAN- ja BLE-omaisuusseurantalaite, joka toimii seurantalaitteena tai majakkana.
+
+Full list of pages: https://tektelic.fi/sitemap.xml
