@@ -1,8 +1,24 @@
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-81D0EQ5W50"></script>
+<!-- GA4 + GDPR consent (Google Consent Mode v2, default denied). gtag.js loads only after "accept". -->
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-81D0EQ5W50');
+(function(){
+var GA_ID='G-81D0EQ5W50',KEY='cookie_consent_v1';
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+window.gtag=window.gtag||gtag;
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+var loaded=false;
+function loadGA(){if(loaded)return;loaded=true;gtag('consent','update',{analytics_storage:'granted'});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);gtag('js',new Date());gtag('config',GA_ID);}
+var c=null;try{c=localStorage.getItem(KEY);}catch(e){}
+if(c==='granted'){loadGA();return;}
+if(c==='denied'){return;}
+function show(){if(document.getElementById('cc-banner'))return;var b=document.createElement('div');b.id='cc-banner';b.setAttribute('role','dialog');b.setAttribute('aria-live','polite');
+b.style.cssText='position:fixed;left:16px;right:16px;bottom:16px;z-index:2147483000;max-width:640px;margin:0 auto;background:#0d1b24;color:#fff;padding:16px 18px;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;flex-wrap:wrap;gap:12px;align-items:center';
+var p=document.createElement('p');p.style.cssText='margin:0;flex:1 1 320px';p.textContent="Käytämme analytiikkaevästeitä (Google Analytics) ymmärtääksemme, miten sivustoa käytetään. Ne otetaan käyttöön vain suostumuksellasi."+' ';var a=document.createElement('a');a.href="/tietosuoja/";a.textContent="Tietosuojaseloste";a.style.cssText='color:#7fd3ff;text-decoration:underline';p.appendChild(a);
+function btn(t,primary){var x=document.createElement('button');x.type='button';x.textContent=t;x.style.cssText='cursor:pointer;border-radius:6px;padding:8px 14px;font:600 14px system-ui,sans-serif;border:1px solid #fff;'+(primary?'background:#fff;color:#0d1b24':'background:transparent;color:#fff');return x;}
+var r=btn("Kieltäydyn",false),k=btn("Hyväksyn",true);
+r.onclick=function(){try{localStorage.setItem(KEY,'denied');}catch(e){}b.remove();};
+k.onclick=function(){try{localStorage.setItem(KEY,'granted');}catch(e){}b.remove();loadGA();};
+b.appendChild(p);b.appendChild(r);b.appendChild(k);document.body.appendChild(b);}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',show);}else{show();}
+})();
 </script>

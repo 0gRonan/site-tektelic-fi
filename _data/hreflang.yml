@@ -23,3 +23,21 @@ posts:
   maankosteusanturit-kuinka-valita: /blogi/mullaniiskuse-andurid-kuidas-valida/
   amr-vai-ami-alykas-mittarointi: /blogi/amr-voi-ami-nutikas-arvestus/
   lorawan-yhdyskaytavan-ukkossuojaus: /blogi/valispaigalduse-lorawan-luusi-piksekaitse/
+
+# Pages équivalentes sur tektelic.lv / tektelic.lt (hreflang réciproques)
+baltic:
+  "/":
+    lv: https://tektelic.lv/
+    lt: https://tektelic.lt
+  "/tuotteet/":
+    lv: https://tektelic.lv/produkti
+    lt: https://tektelic.lt/produktai
+  "/ratkaisut/":
+    lv: https://tektelic.lv/risinajumi
+    lt: https://tektelic.lt/sprendimai
+  "/meista/":
+    lv: https://tektelic.lv/par-mums
+    lt: https://tektelic.lt/apie-mus
+  "/yhteystiedot/":
+    lv: https://tektelic.lv/kontakti
+    lt: https://tektelic.lt/kontaktai

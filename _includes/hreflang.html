@@ -15,5 +15,10 @@
 {%- if other_path -%}
 <link rel="alternate" hreflang="{{ hl.self_lang }}" href="{{ canonical }}">
 <link rel="alternate" hreflang="{{ hl.other_lang }}" href="{{ hl.counterpart_base | append: other_path }}">
+{%- assign bl = hl.baltic[page.url] -%}
+{%- if bl %}
+<link rel="alternate" hreflang="lv" href="{{ bl.lv }}">
+<link rel="alternate" hreflang="lt" href="{{ bl.lt }}">
+{%- endif -%}
 {%- endif -%}
 {%- endif -%}
