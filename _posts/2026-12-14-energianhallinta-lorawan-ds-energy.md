@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Energiankulutuksen hallinta LoRaWANilla: yhdestä mittarista jokaiseen koneeseen"
-description: "Miten LoRaWAN-verkko ja TEKTELIC-yhdyskäytävät mahdollistavat sähkön, lämmön ja veden mittaamisen monessa pisteessä ja säästökohteiden löytämisen."
+description: "Miten LoRaWAN-verkko ja TEKTELIC-yhdyskäytävät auttavat mittaamaan sähköä, lämpöä ja vettä monessa pisteessä ja löytämään säästökohteet."
 date: 2026-12-14 08:00:00 +0200
 slug: energianhallinta-lorawan-ds-energy
 lang: fi
